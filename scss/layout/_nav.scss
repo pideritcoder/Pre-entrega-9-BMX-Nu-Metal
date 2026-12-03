@@ -12,3 +12,5 @@
     }
     &-toggler { background-color: variables.$color-blanco; }
 }
+.navbar a:focus-visible { outline-color: variables.$color-blanco; }
+.navbar-toggler:focus-visible { outline-color: variables.$color-blanco; }

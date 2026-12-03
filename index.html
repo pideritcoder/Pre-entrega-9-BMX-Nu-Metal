@@ -3,23 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conoce el BMX, su historia y sus disciplinas Freestyle y Race.">
-    <title>BMX | Inicio</title>
+    <meta name="description" content="Descubre el BMX, sus disciplinas Freestyle y Race, la cultura urbana y la comunidad ciclista. Conoce sus orígenes y cómo empezar a practicar.">
+    <title>BMX: historia, Freestyle y Race | Libertad sobre ruedas</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
+    <!-- Animate.css -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
     <!-- CSS personalizado -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+
+    <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
 
     <!-- Encabezado y navegación -->
     <header>
-        <nav class="navbar navbar-expand-lg">
+        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
             <div class="container">
+
                 <a class="navbar-brand" href="index.html">BMX</a>
 
                 <button class="navbar-toggler" type="button"
@@ -33,6 +38,7 @@
 
                 <div class="collapse navbar-collapse" id="menu">
                     <ul class="navbar-nav ms-auto">
+
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
                         </li>
@@ -52,206 +58,475 @@
                         <li class="nav-item">
                             <a class="nav-link" href="pages/contacto.html">Contacto</a>
                         </li>
+
                     </ul>
                 </div>
+
             </div>
         </nav>
     </header>
 
     <!-- Contenido principal -->
-    <main class="container">
+    <main class="container" id="contenido">
 
         <!-- Introducción -->
         <section class="row align-items-center g-4 mb-5 portada">
+
             <div class="col-12 col-md-6">
-                <h1 class="animate__animated animate__fadeIn">BMX: Libertad sobre ruedas</h1>
+
+                <h1 class="animate__animated animate__fadeIn">
+                    BMX: Libertad sobre ruedas
+                </h1>
+
                 <p>
                     El BMX es un deporte que combina velocidad,
                     creatividad y cultura urbana. Nació como una
                     alternativa al motocross y se convirtió en
                     una disciplina reconocida internacionalmente.
                 </p>
+
                 <p>
                     Actualmente, miles de ciclistas practican BMX
                     en pistas, parques y espacios urbanos.
                     Sus principales disciplinas son Freestyle y Race.
                 </p>
+
             </div>
 
             <div class="col-12 col-md-6">
+
                 <img src="img/bmx-inicio.jpg"
-                     alt="Ciclista practicando BMX"
-                     class="img-fluid rounded">
+                     alt="Ciclista BMX realizando un salto aéreo sobre una rampa"
+                     class="img-fluid rounded animate__animated animate__fadeInUp"
+                     width="1200"
+                     height="630">
+
             </div>
+
         </section>
 
-        <!-- Carousel -->
+        <!-- Video de presentación BMX -->
         <section class="mb-5">
+
+            <h2 class="mb-4">BMX Street: creatividad y superación</h2>
+
+            <div class="video-bmx">
+
+                <figure>
+
+                    <iframe
+                        src="https://www.youtube.com/embed/lI9xwFeaV6g?si=H4hnIkFGNfbWNJy6"
+                        title="Vans BMX Low &amp; Hi con Dakota Roche"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <figcaption>
+                        Low &amp; Hi - Vans BMX, dirigido por Calvin Kosovich.
+                    </figcaption>
+
+                </figure>
+
+                <div>
+
+                    <p>
+                        Low &amp; Hi es una producción de Vans BMX
+                        protagonizada por Dakota Roche y dirigida
+                        por Calvin Kosovich. El proyecto muestra
+                        la creatividad, la perseverancia y la exigencia
+                        física y mental del BMX Street.
+                    </p>
+
+                    <p>
+                        Filmado durante 14 meses en California, Houston,
+                        Copenhague y Nueva York, el video refleja
+                        la búsqueda de nuevos espacios urbanos y
+                        el compromiso necesario para perfeccionar
+                        cada truco.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Carrusel -->
+        <section class="mb-5">
+
             <h2 class="mb-4">Descubre el mundo del BMX</h2>
 
-            <div id="carouselBMX" class="carousel slide">
+            <div id="carouselBMX"
+                 class="carousel slide"
+                 aria-label="Disciplinas e historia del BMX">
 
                 <div class="carousel-indicators">
+
                     <button type="button"
                             data-bs-target="#carouselBMX"
                             data-bs-slide-to="0"
                             class="active"
                             aria-current="true"
-                            aria-label="Diapositiva 1"></button>
+                            aria-label="Diapositiva 1">
+                    </button>
 
                     <button type="button"
                             data-bs-target="#carouselBMX"
                             data-bs-slide-to="1"
-                            aria-label="Diapositiva 2"></button>
+                            aria-label="Diapositiva 2">
+                    </button>
 
                     <button type="button"
                             data-bs-target="#carouselBMX"
                             data-bs-slide-to="2"
-                            aria-label="Diapositiva 3"></button>
+                            aria-label="Diapositiva 3">
+                    </button>
+
                 </div>
 
                 <div class="carousel-inner rounded">
+
+                    <!-- Diapositiva Historia -->
                     <div class="carousel-item active">
-                        <img src="img/bmx-historia.jpg"
+
+                        <img src="img/bmx-historia-decada-1970.jpg"
+                             alt="Corredores de BMX en una pista de tierra delimitada por neumáticos, en una fotografía en blanco y negro"
                              class="d-block w-100"
-                             alt="Ciclista practicando BMX en sus primeros años">
+                             width="1200"
+                             height="760"
+                             loading="lazy">
+
                         <div class="carousel-caption">
                             <h3>Historia del BMX</h3>
                             <p>Conoce los orígenes de este deporte.</p>
                         </div>
+
                     </div>
 
+                    <!-- Diapositiva Freestyle -->
                     <div class="carousel-item">
-                        <img src="img/bmx-freestyle.jpg"
+
+                        <img src="img/bmx-freestyle-acrobacia.jpg"
+                             alt="Ciclista con camiseta roja realizando una acrobacia aérea en un skatepark"
                              class="d-block w-100"
-                             alt="Ciclista realizando un salto de BMX Freestyle">
+                             width="2048"
+                             height="1367"
+                             loading="lazy">
+
                         <div class="carousel-caption">
                             <h3>BMX Freestyle</h3>
                             <p>Creatividad, trucos y saltos.</p>
                         </div>
+
                     </div>
 
+                    <!-- Diapositiva Race -->
                     <div class="carousel-item">
-                        <img src="img/bmx-race.jpg"
+
+                        <img src="img/bmx-race-competencia.jpg"
+                             alt="Corredores de BMX superando un desnivel en una pista de tierra"
                              class="d-block w-100"
-                             alt="Ciclistas compitiendo en una carrera de BMX">
+                             width="1200"
+                             height="800"
+                             loading="lazy">
+
                         <div class="carousel-caption">
                             <h3>BMX Race</h3>
                             <p>Velocidad y competencia sobre ruedas.</p>
                         </div>
+
                     </div>
+
                 </div>
 
+                <!-- Botón anterior -->
                 <button class="carousel-control-prev"
                         type="button"
                         data-bs-target="#carouselBMX"
                         data-bs-slide="prev">
+
                     <span class="carousel-control-prev-icon"
                           aria-hidden="true"></span>
+
                     <span class="visually-hidden">Anterior</span>
+
                 </button>
 
+                <!-- Botón siguiente -->
                 <button class="carousel-control-next"
                         type="button"
                         data-bs-target="#carouselBMX"
                         data-bs-slide="next">
+
                     <span class="carousel-control-next-icon"
                           aria-hidden="true"></span>
+
                     <span class="visually-hidden">Siguiente</span>
+
                 </button>
+
             </div>
+
         </section>
 
-        <!-- Tarjetas -->
+        <!-- Tarjetas de navegación -->
         <section class="mb-5">
+
             <h2 class="mb-4">Explora nuestras secciones</h2>
 
             <div class="row g-4">
 
+                <!-- Tarjeta Historia -->
                 <div class="col-12 col-md-4">
+
                     <article class="card h-100">
-                        <img src="img/bmx-historia.jpg"
+
+                        <img src="img/bmx-historia-origen.jpg"
+                             alt="Corredores de BMX con cascos y bicicletas numeradas en una fotografía histórica en blanco y negro"
                              class="card-img-top"
-                             alt="Ciclista practicando BMX">
+                             loading="lazy">
+
                         <div class="card-body d-flex flex-column">
+
                             <h3 class="card-title h5">Historia</h3>
+
                             <p class="card-text">
                                 Descubre cómo nació el BMX
                                 y cómo evolucionó con los años.
                             </p>
+
                             <a href="pages/historia.html"
                                class="btn btn-primary mt-auto">
                                 Ver historia
                             </a>
+
                         </div>
+
                     </article>
+
                 </div>
 
+                <!-- Tarjeta Freestyle -->
                 <div class="col-12 col-md-4">
+
                     <article class="card h-100">
-                        <img src="img/bmx-freestyle.jpg"
+
+                        <img src="img/bmx-freestyle-acrobacia.jpg"
+                             alt="Ciclista BMX con camiseta roja realizando una acrobacia aérea en un skatepark"
                              class="card-img-top"
-                             alt="Ciclista realizando trucos de BMX">
+                             loading="lazy">
+
                         <div class="card-body d-flex flex-column">
+
                             <h3 class="card-title h5">Freestyle</h3>
+
                             <p class="card-text">
                                 Conoce las modalidades y los
                                 trucos del BMX Freestyle.
                             </p>
+
                             <a href="pages/freestyle.html"
                                class="btn btn-primary mt-auto">
                                 Ver Freestyle
                             </a>
+
                         </div>
+
                     </article>
+
                 </div>
 
+                <!-- Tarjeta Race -->
                 <div class="col-12 col-md-4">
+
                     <article class="card h-100">
-                        <img src="img/bmx-race.jpg"
+
+                        <img src="img/bmx-race-competencia.jpg"
+                             alt="Corredores de BMX Race superando un desnivel en una pista de tierra"
                              class="card-img-top"
-                             alt="Ciclistas participando en BMX Race">
+                             loading="lazy">
+
                         <div class="card-body d-flex flex-column">
+
                             <h3 class="card-title h5">Race</h3>
+
                             <p class="card-text">
                                 Aprende sobre las pistas,
                                 las carreras y la velocidad del BMX.
                             </p>
+
                             <a href="pages/race.html"
                                class="btn btn-primary mt-auto">
                                 Ver Race
                             </a>
+
                         </div>
+
                     </article>
+
                 </div>
 
             </div>
+
         </section>
 
+        <!-- Disciplinas del BMX -->
         <section class="bloque-destacado">
+
             <h2>Una bicicleta, dos formas de vivir el deporte</h2>
-            <p>En una pista de Race, la atención está en el recorrido, la salida y las curvas. En Freestyle, cada obstáculo ofrece una oportunidad para crear una línea propia. Ambas modalidades comparten la necesidad de controlar la bicicleta y progresar con paciencia.</p>
-            <p>Si estás comenzando, visita un espacio habilitado, observa a otros ciclistas y practica primero el equilibrio y el frenado. Usa casco y protecciones adecuadas. No necesitas dominar saltos para disfrutar del BMX.</p>
+
+            <p>
+                En una pista de Race, la atención está en el recorrido,
+                la salida y las curvas. En Freestyle, cada obstáculo
+                ofrece una oportunidad para crear una línea propia.
+                Ambas modalidades comparten la necesidad de controlar
+                la bicicleta y progresar con paciencia.
+            </p>
+
+            <p>
+                Si estás comenzando, visita un espacio habilitado,
+                observa a otros ciclistas y practica primero el equilibrio
+                y el frenado. Usa casco y protecciones adecuadas.
+                No necesitas dominar saltos para disfrutar del BMX.
+            </p>
+
         </section>
 
-        <!-- Video BMX -->
-        <section class="video-bmx">
-            <div>
-                <h2>BMX en movimiento</h2>
-                <p>Observa cómo los ciclistas enlazan curvas y saltos, mantienen el equilibrio y adaptan su velocidad al terreno. Los videos son una buena manera de conocer las diferencias entre Race y Freestyle.</p>
+        <!-- Cultura urbana y comunidad -->
+        <section>
+
+            <h2>Cultura urbana y comunidad BMX</h2>
+
+            <p>
+                El BMX también es una forma de compartir experiencias.
+                En los parques y pistas, los ciclistas aprenden unos
+                de otros y desarrollan su propio estilo. Respetar los
+                turnos y cuidar los espacios de práctica permite que
+                principiantes y ciclistas experimentados disfruten juntos.
+            </p>
+
+            <div class="galeria-grid">
+
+                <figure>
+
+                    <img src="img/bmx-cultura-urbana.jpg"
+                         alt="Grupo de ciclistas BMX recorriendo una calle de la ciudad"
+                         class="img-fluid rounded"
+                         width="1529"
+                         height="860"
+                         loading="lazy">
+
+                    <figcaption>
+                        La bicicleta como parte de la cultura urbana.
+                    </figcaption>
+
+                </figure>
+
+                <figure>
+
+                    <img src="img/bmx-comunidad.jpg"
+                         alt="Ciclistas reunidos en un skatepark al atardecer"
+                         class="img-fluid rounded"
+                         width="2000"
+                         height="1000"
+                         loading="lazy">
+
+                    <figcaption>
+                        Un espacio de encuentro para la comunidad BMX.
+                    </figcaption>
+
+                </figure>
+
             </div>
 
+        </section>
+
+        <!-- Cómo comenzar en BMX -->
+        <section class="video-bmx">
+
             <figure>
-                <iframe
-                    src="https://www.youtube.com/embed/UbtaG0gMSyQ?si=dK5Ekh33CUaX8bs3"
-                    title="BMX en movimiento"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
-                <figcaption>BMX: creatividad, técnica y libertad.</figcaption>
+
+                <img src="img/bmx-inicio-acrobacia.jpg"
+                     alt="Ciclista BMX en el aire sobre un skatepark al aire libre"
+                     class="img-fluid rounded"
+                     width="2048"
+                     height="1363"
+                     loading="lazy">
+
+                <figcaption>
+                    Creatividad y control de la bicicleta en el aire.
+                </figcaption>
+
             </figure>
+
+            <div>
+
+                <h2>Cómo empezar en BMX</h2>
+
+                <p>
+                    Elige primero un lugar autorizado y una bicicleta
+                    adecuada para tu disciplina. Practica el equilibrio,
+                    los giros y el frenado antes de intentar saltos.
+                    Si prefieres las rampas y la expresión personal,
+                    explora Freestyle; si te atraen las carreras en
+                    pistas, conoce Race.
+                </p>
+
+                <a href="pages/contacto.html">
+                    Consulta las preguntas frecuentes sobre BMX
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Video BMX en Argentina -->
+        <section class="mb-5">
+
+            <h2 class="mb-4">BMX en Argentina: deporte y comunidad</h2>
+
+            <div class="video-bmx">
+
+                <figure>
+
+                    <iframe
+                        src="https://www.youtube.com/embed/UbtaG0gMSyQ?si=dK5Ekh33CUaX8bs3"
+                        title="Argentina Jam - Encuentro de ciclistas BSD BMX en Córdoba"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <figcaption>
+                        Argentina Jam - BSD BMX, video realizado por Dave Sowerby.
+                    </figcaption>
+
+                </figure>
+
+                <div>
+
+                    <p>
+                        Argentina Jam es un video del equipo BSD BMX
+                        que muestra un encuentro de ciclistas en el
+                        skatepark del Parque Sarmiento, en Córdoba,
+                        Argentina.
+                    </p>
+
+                    <p>
+                        Ciclistas de diferentes regiones del país
+                        se reunieron para compartir trucos, experiencias
+                        y su pasión por el BMX Freestyle. Este encuentro
+                        refleja la importancia de la comunidad, la amistad
+                        y la cultura urbana dentro de este deporte.
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>

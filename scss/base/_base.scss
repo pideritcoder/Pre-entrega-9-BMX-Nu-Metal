@@ -22,3 +22,20 @@ figcaption { margin-top: 0.5rem; color: #475569; font-size: 0.9rem; }
 @media (min-width: 1024px) {
     main { padding-top: variables.$espacio * 4; }
 }
+
+/* Enlaces y navegación mediante teclado */
+main a:not(.btn) { color: variables.$color-enlace; }
+:focus-visible {
+    outline: 3px solid variables.$color-enlace;
+    outline-offset: 3px;
+}
+.salto-contenido {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 1100;
+    padding: 0.75rem;
+    background: variables.$color-blanco;
+    color: variables.$color-enlace;
+    &:focus { top: 1rem; }
+}

@@ -1,4 +1,5 @@
-/* Entrega 8 - BMX */
+@charset "UTF-8";
+/* Entrega 9 - BMX */
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
 /* Valores reutilizables */
 h1, h2, h3 {
@@ -66,6 +67,29 @@ figcaption {
     padding-top: 4rem;
   }
 }
+/* Enlaces y navegación mediante teclado */
+main a:not(.btn) {
+  color: #174e86;
+}
+
+:focus-visible {
+  outline: 3px solid #174e86;
+  outline-offset: 3px;
+}
+
+.salto-contenido {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 1100;
+  padding: 0.75rem;
+  background: #ffffff;
+  color: #174e86;
+}
+.salto-contenido:focus {
+  top: 1rem;
+}
+
 header {
   border-bottom: 3px solid #4da3ff;
 }
@@ -125,6 +149,14 @@ header {
   background-color: #ffffff;
 }
 
+.navbar a:focus-visible {
+  outline-color: #ffffff;
+}
+
+.navbar-toggler:focus-visible {
+  outline-color: #ffffff;
+}
+
 footer {
   display: flex;
   justify-content: center;
@@ -142,17 +174,47 @@ footer {
 }
 
 .carousel-caption {
-  background-color: rgba(17, 17, 17, 0.8);
+  bottom: 3rem;
+  background-color: #111111;
   border-radius: 8px;
-  padding: 0.5rem;
+  padding: 0.75rem;
 }
 .carousel-caption h3 {
-  color: #fff;
+  color: #ffffff;
   font-size: 1.1rem;
 }
 .carousel-caption p {
+  color: #ffffff;
   margin-bottom: 0;
   font-size: 0.9rem;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+}
+.carousel-control-prev:focus-visible,
+.carousel-control-next:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: -4px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #111111;
+  border-radius: 50%;
+  background-size: 65%;
+}
+
+.carousel-indicators {
+  margin-bottom: 0.5rem;
+}
+.carousel-indicators [data-bs-target] {
+  background-color: #ffffff;
+  box-shadow: 0 0 0 2px #111111;
 }
 
 @media (min-width: 768px) {
@@ -165,7 +227,7 @@ footer {
     height: 420px;
   }
 }
-.bloque-destacado, .card {
+.galeria-grid figure, form, .preguntas-bmx details, .bloque-destacado, .card {
   border: 1px solid #dddddd;
   border-radius: 0.75rem;
 }
@@ -246,6 +308,43 @@ footer {
   border-radius: 0.75rem;
 }
 
+/* Paneles que comparten el mismo borde y radio */
+.galeria-grid figure {
+  padding: 1rem;
+}
+
+.card-body .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preguntas-bmx details {
+  margin-bottom: 0.75rem;
+}
+
+@keyframes entrada-portada {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.portada {
+  animation: entrada-portada 400ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portada {
+    animation: none;
+  }
+  .animate__animated {
+    animation: none !important;
+  }
+}
 .btn-primary {
   background-color: #111111;
   border-color: #111111;
@@ -254,6 +353,19 @@ footer {
   background-color: #4da3ff;
   border-color: #4da3ff;
   color: #111111;
+}
+
+.btn-primary:disabled {
+  background-color: #111111;
+  border-color: #111111;
+  color: #ffffff;
+  opacity: 1;
+}
+
+.btn-primary:active, .btn-primary:focus-visible {
+  background-color: #111111;
+  color: #ffffff;
+  border-color: #111111;
 }
 
 .accordion-button:not(.collapsed) {
@@ -279,7 +391,6 @@ form {
 
 .preguntas-bmx details {
   padding: 1rem;
-  border-bottom: 1px solid #dddddd;
 }
 .preguntas-bmx details summary {
   font-weight: 700;
@@ -293,4 +404,12 @@ form {
   form {
     padding: 2rem;
   }
+}
+.form-control, .form-select {
+  border-color: #64748b;
+}
+
+.form-control:focus-visible, .form-select:focus-visible, .accordion-button:focus-visible {
+  outline: 3px solid #174e86;
+  outline-offset: 2px;
 }
