@@ -1,14 +1,31 @@
-@use "../utilities/variables";
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
-h1, h2, h3 {
-    color: variables.$color-fondo;
-    font-weight: 700;
+@use "../utilities/variables";
+
+// Importación centralizada de Google Fonts.
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+// Jerarquía tipográfica mediante tamaños definidos en REM.
+h1,
+h2,
+h3 {
+  color: inherit;
+  font-weight: 700;
 }
-h1 { font-size: clamp(1.9rem, 4vw, 3rem); }
-h2 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
-p { line-height: variables.$interlineado; }
-.animate__animated { --animate-duration: 500ms; }
-@media (prefers-reduced-motion: reduce) {
-    .animate__animated { animation: none; }
+
+// Tamaños tipográficos constantes entre breakpoints.
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+// Interlineado para favorecer la legibilidad.
+p {
+  line-height: variables.$interlineado;
 }

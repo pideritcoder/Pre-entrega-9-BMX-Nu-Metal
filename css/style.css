@@ -1,32 +1,28 @@
-@charset "UTF-8";
 /* Entrega 9 - BMX */
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
-h1, h2, h3 {
-  color: #111111;
+h1,
+h2,
+h3 {
+  color: inherit;
   font-weight: 700;
 }
 
 h1 {
-  font-size: clamp(1.9rem, 4vw, 3rem);
+  font-size: 2rem;
 }
 
 h2 {
-  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
 }
 
 p {
   line-height: 1.6;
 }
 
-.animate__animated {
-  --animate-duration: 500ms;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate__animated {
-    animation: none;
-  }
-}
 body {
   font-family: "Roboto", sans-serif;
   background-color: #ffffff;
@@ -51,7 +47,7 @@ figure {
 }
 
 figcaption {
-  margin-top: 0.5rem;
+  margin-top: 8px;
   color: #475569;
   font-size: 0.9rem;
 }
@@ -66,27 +62,21 @@ figcaption {
     padding-top: 64px;
   }
 }
-/* Enlaces y navegación mediante teclado */
 main a:not(.btn) {
   color: #174e86;
-}
-
-:focus-visible {
-  outline: 3px solid #174e86;
-  outline-offset: 3px;
 }
 
 .salto-contenido {
   position: absolute;
   top: -100px;
-  left: 1rem;
+  left: 16px;
   z-index: 1100;
-  padding: 0.75rem;
-  background: #ffffff;
+  padding: 12px;
+  background-color: #ffffff;
   color: #174e86;
 }
 .salto-contenido:focus {
-  top: 1rem;
+  top: 16px;
 }
 
 header {
