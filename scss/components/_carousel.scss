@@ -1,64 +1,72 @@
+
+@use "../utilities/variables";
 @use "../utilities/mixins";
 
-.carousel-item img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
+// Personalización del carrusel mediante clases propias.
+.diapositiva-bmx img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
 }
 
-.carousel-caption {
-    bottom: 3rem;
-    background-color: #111111;
-    border-radius: 8px;
-    padding: 0.75rem;
+// Fondo oscuro para favorecer la legibilidad del texto.
+.texto-carrusel {
+  bottom: 48px;
+  background-color: variables.$color-fondo;
+  border-radius: 8px;
+  padding: 12px;
 
-    h3 {
-        color: #ffffff;
-        font-size: 1.1rem;
-    }
+  h3 {
+    color: variables.$color-blanco;
+    font-size: 1.1rem;
+  }
 
-    p {
-        color: #ffffff;
-        margin-bottom: 0;
-        font-size: 0.9rem;
-    }
+  p {
+    color: variables.$color-blanco;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+  }
 }
 
-.carousel-control-prev,
-.carousel-control-next {
-    @include mixins.centrar-flex(center, center);
-    opacity: 1;
+// Distribución de los controles mediante un mixin.
+.control-carrusel {
+  @include mixins.centrar-flex(center, center);
+  opacity: 1;
 
-    &:focus-visible {
-        outline: 3px solid #ffffff;
-        outline-offset: -4px;
-    }
+  // Indicador visible para la navegación por teclado.
+  &:focus-visible {
+    outline: 3px solid variables.$color-blanco;
+    outline-offset: -4px;
+    box-shadow: inset 0 0 0 2px variables.$color-fondo;
+  }
 }
 
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-    background-color: #111111;
-    border-radius: 50%;
-    background-size: 65%;
+.icono-carrusel {
+  background-color: variables.$color-fondo;
+  border-radius: 50%;
+  background-size: 65%;
 }
 
-.carousel-indicators {
-    margin-bottom: 0.5rem;
+// Indicadores con contraste sobre las imágenes.
+.indicadores-carrusel {
+  margin-bottom: 8px;
 
-    [data-bs-target] {
-        background-color: #ffffff;
-        box-shadow: 0 0 0 2px #111111;
-    }
+  [data-bs-target] {
+    background-color: variables.$color-blanco;
+    box-shadow: 0 0 0 2px variables.$color-fondo;
+  }
 }
 
+// Adaptación a pantallas de tablet.
 @media (min-width: 768px) {
-    .carousel-item img {
-        height: 340px;
-    }
+  .diapositiva-bmx img {
+    height: 340px;
+  }
 }
 
+// Adaptación a pantallas de escritorio.
 @media (min-width: 1024px) {
-    .carousel-item img {
-        height: 420px;
-    }
+  .diapositiva-bmx img {
+    height: 420px;
+  }
 }

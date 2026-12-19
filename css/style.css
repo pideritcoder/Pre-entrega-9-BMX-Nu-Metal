@@ -149,64 +149,62 @@ footer {
   text-align: center;
 }
 
-.carousel-item img {
+.diapositiva-bmx img {
   width: 100%;
   height: 240px;
   object-fit: cover;
 }
 
-.carousel-caption {
-  bottom: 3rem;
+.texto-carrusel {
+  bottom: 48px;
   background-color: #111111;
   border-radius: 8px;
-  padding: 0.75rem;
+  padding: 12px;
 }
-.carousel-caption h3 {
+.texto-carrusel h3 {
   color: #ffffff;
   font-size: 1.1rem;
 }
-.carousel-caption p {
+.texto-carrusel p {
   color: #ffffff;
   margin-bottom: 0;
   font-size: 0.9rem;
 }
 
-.carousel-control-prev,
-.carousel-control-next {
+.control-carrusel {
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
   opacity: 1;
 }
-.carousel-control-prev:focus-visible,
-.carousel-control-next:focus-visible {
+.control-carrusel:focus-visible {
   outline: 3px solid #ffffff;
   outline-offset: -4px;
+  box-shadow: inset 0 0 0 2px #111111;
 }
 
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
+.icono-carrusel {
   background-color: #111111;
   border-radius: 50%;
   background-size: 65%;
 }
 
-.carousel-indicators {
-  margin-bottom: 0.5rem;
+.indicadores-carrusel {
+  margin-bottom: 8px;
 }
-.carousel-indicators [data-bs-target] {
+.indicadores-carrusel [data-bs-target] {
   background-color: #ffffff;
   box-shadow: 0 0 0 2px #111111;
 }
 
 @media (min-width: 768px) {
-  .carousel-item img {
+  .diapositiva-bmx img {
     height: 340px;
   }
 }
 @media (min-width: 1024px) {
-  .carousel-item img {
+  .diapositiva-bmx img {
     height: 420px;
   }
 }
