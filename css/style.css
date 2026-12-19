@@ -91,10 +91,12 @@ header {
 
 .introduccion-historia {
   border-left: 4px solid #4da3ff;
-  padding-left: 0.5rem;
+  padding-left: 8px;
 }
 
-.introduccion-freestyle img, .introduccion-race img, .introduccion-contacto img {
+.introduccion-freestyle img,
+.introduccion-race img,
+.introduccion-contacto img {
   width: 100%;
   aspect-ratio: 16/10;
   object-fit: cover;

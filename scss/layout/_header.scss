@@ -1,21 +1,53 @@
 @use "../utilities/variables";
-header { border-bottom: 3px solid variables.$color-acento; }
+
+// Estilo general del encabezado.
+header {
+  border-bottom: 3px solid variables.$color-acento;
+}
+
+// Portada con colores y espaciados reutilizables.
 .portada {
-    padding: variables.$espacio;
-    background: linear-gradient(120deg, #eaf4ff, #ffffff);
-    border-radius: variables.$radio;
+  padding: variables.$espacio;
+  background: linear-gradient(
+    120deg,
+    variables.$color-acordeon-activo,
+    variables.$color-blanco
+  );
+  border-radius: variables.$radio;
 }
-.introduccion-historia { border-left: 4px solid variables.$color-acento; padding-left: 0.5rem; }
-.introduccion-freestyle img, .introduccion-race img, .introduccion-contacto img {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
+
+// PX para bordes y espaciados del Box Model.
+.introduccion-historia {
+  border-left: 4px solid variables.$color-acento;
+  padding-left: 8px;
 }
+
+// Proporciones uniformes para las imágenes.
+.introduccion-freestyle img,
+.introduccion-race img,
+.introduccion-contacto img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+// Adaptación progresiva mediante Mobile First.
 @media (min-width: 768px) {
-    .portada { padding: variables.$espacio * 2; }
-    .introduccion-freestyle > div:first-child { order: 2; }
-    .introduccion-contacto > div:first-child { order: 2; }
+  .portada {
+    padding: variables.$espacio * 2;
+  }
+
+  .introduccion-freestyle > div:first-child {
+    order: 2;
+  }
+
+  .introduccion-contacto > div:first-child {
+    order: 2;
+  }
 }
+
 @media (min-width: 1024px) {
-    .portada { padding: variables.$espacio * 3; }
+  .portada {
+    padding: variables.$espacio * 3;
+  }
 }

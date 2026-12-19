@@ -1,10 +1,12 @@
-
 @use "../utilities/variables";
 
-// Importación centralizada de Google Fonts.
+// Importación única y centralizada de Google Fonts en el CSS compilado.
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
 
-// Jerarquía tipográfica mediante tamaños definidos en REM.
+// REM para tamaños tipográficos, respetando las preferencias del usuario.
+// PX para espaciados y dimensiones fijas del Box Model.
+
+// Jerarquía tipográfica.
 h1,
 h2,
 h3 {
