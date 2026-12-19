@@ -1,25 +1,34 @@
 @use "../utilities/variables";
-.form-control:focus,
-.form-select:focus {
-    border-color: variables.$color-acento;
-    box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
-}
+
+// Estilos generales del formulario.
 form {
-    background-color: variables.$color-suave;
-    padding: variables.$espacio;
-    border-radius: variables.$radio;
+  background-color: variables.$color-suave;
+  padding: variables.$espacio;
+  border-radius: variables.$radio;
 }
+
+// Personalización de campos mediante una clase propia.
+.campo-formulario {
+  border-color: variables.$color-control;
+}
+
+// Preguntas frecuentes.
 .preguntas-bmx details {
-    padding: variables.$espacio;
-    
-    summary { font-weight: 700; cursor: pointer; }
-    p { margin: variables.$espacio 0 0; }
+  padding: variables.$espacio;
+
+  summary {
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  p {
+    margin: variables.$espacio 0 0;
+  }
 }
+
+// Adaptación del formulario a pantallas más amplias.
 @media (min-width: 768px) {
-    form { padding: variables.$espacio * 2; }
-}
-.form-control, .form-select { border-color: variables.$color-control; }
-.form-control:focus-visible, .form-select:focus-visible, .accordion-button:focus-visible {
-    outline: 3px solid variables.$color-enlace;
-    outline-offset: 2px;
+  form {
+    padding: variables.$espacio * 2;
+  }
 }

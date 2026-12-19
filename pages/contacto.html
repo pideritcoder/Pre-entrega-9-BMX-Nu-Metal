@@ -19,11 +19,11 @@
 
     <!-- Encabezado y navegación -->
     <header>
-        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+        <nav class="navbar menu-principal navbar-expand-lg" aria-label="Navegación principal">
             <div class="container">
-                <a class="navbar-brand" href="../index.html">BMX</a>
+                <a class="navbar-brand menu-marca" href="../index.html">BMX</a>
 
-                <button class="navbar-toggler" type="button"
+                <button class="navbar-toggler menu-boton" type="button"
                         data-bs-toggle="collapse"
                         data-bs-target="#menu"
                         aria-controls="menu"
@@ -35,19 +35,19 @@
                 <div class="collapse navbar-collapse" id="menu">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
-                            <a class="nav-link" href="../index.html">Inicio</a>
+                            <a class="nav-link menu-enlace" href="../index.html">Inicio</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="historia.html">Historia</a>
+                            <a class="nav-link menu-enlace" href="historia.html">Historia</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="freestyle.html">Freestyle</a>
+                            <a class="nav-link menu-enlace" href="freestyle.html">Freestyle</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="race.html">Race</a>
+                            <a class="nav-link menu-enlace" href="race.html">Race</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                            <a class="nav-link menu-enlace active" aria-current="page" href="contacto.html">Contacto</a>
                         </li>
                     </ul>
                 </div>
@@ -91,7 +91,7 @@
                             Nombre
                         </label>
                         <input type="text"
-                               class="form-control"
+                               class="form-control campo-formulario"
                                id="nombre"
                                name="nombre"
                                autocomplete="name"
@@ -103,7 +103,7 @@
                             Correo electrónico
                         </label>
                         <input type="email"
-                               class="form-control"
+                               class="form-control campo-formulario"
                                id="correo"
                                name="correo"
                                autocomplete="email"
@@ -114,7 +114,7 @@
                         <label for="disciplina" class="form-label">
                             Disciplina favorita
                         </label>
-                        <select class="form-select"
+                        <select class="form-select campo-formulario"
                                 id="disciplina"
                                 name="disciplina"
                                 required>
@@ -131,7 +131,7 @@
                         <label for="mensaje" class="form-label">
                             Mensaje
                         </label>
-                        <textarea class="form-control"
+                        <textarea class="form-control campo-formulario"
                                   id="mensaje"
                                   name="mensaje"
                                   rows="5"
@@ -139,7 +139,7 @@
                     </div>
 
                     <div class="col-12">
-                        <button type="submit" class="btn btn-primary" disabled>
+                        <button type="submit" class="btn btn-primary boton-principal" disabled>
                             Enviar mensaje (demo)
                         </button>
                     </div>

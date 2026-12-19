@@ -116,34 +116,26 @@ header {
     padding: 48px;
   }
 }
-.navbar {
+.menu-principal {
   background-color: #111111;
 }
-.navbar-brand {
+.menu-principal .menu-marca {
   color: #ffffff;
 }
-.navbar-brand:hover, .navbar-brand:focus {
+.menu-principal .menu-marca:hover {
   color: #4da3ff;
 }
-.navbar .nav-link {
+.menu-principal .menu-enlace {
   color: #ffffff;
 }
-.navbar .nav-link:hover, .navbar .nav-link:focus {
+.menu-principal .menu-enlace:hover {
   color: #4da3ff;
 }
-.navbar .nav-link.active {
+.menu-principal .menu-enlace[aria-current=page] {
   color: #4da3ff;
 }
-.navbar-toggler {
+.menu-principal .menu-boton {
   background-color: #ffffff;
-}
-
-.navbar a:focus-visible {
-  outline-color: #ffffff;
-}
-
-.navbar-toggler:focus-visible {
-  outline-color: #ffffff;
 }
 
 footer {
@@ -336,48 +328,34 @@ form,
     animation: none;
   }
 }
-.btn-primary {
-  background-color: #111111;
-  border-color: #111111;
-}
-.btn-primary:hover, .btn-primary:focus {
-  background-color: #4da3ff;
-  border-color: #4da3ff;
-  color: #111111;
-}
-
-.btn-primary:disabled {
-  background-color: #111111;
-  border-color: #111111;
-  color: #ffffff;
-  opacity: 1;
+.boton-principal {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: #111111;
+  --bs-btn-border-color: #111111;
+  --bs-btn-hover-color: #111111;
+  --bs-btn-hover-bg: #4da3ff;
+  --bs-btn-hover-border-color: #111111;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: #111111;
+  --bs-btn-active-border-color: #111111;
+  --bs-btn-disabled-color: #ffffff;
+  --bs-btn-disabled-bg: #111111;
+  --bs-btn-disabled-border-color: #111111;
 }
 
-.btn-primary:active, .btn-primary:focus-visible {
-  background-color: #111111;
-  color: #ffffff;
-  border-color: #111111;
-}
-
-.accordion-button:not(.collapsed) {
-  background-color: #eaf4ff;
-  color: #111111;
-}
-.accordion-button:focus {
-  border-color: #4da3ff;
-  box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
-}
-
-.form-control:focus,
-.form-select:focus {
-  border-color: #4da3ff;
-  box-shadow: 0 0 0 0.25rem rgba(77, 163, 255, 0.25);
+.boton-acordeon {
+  --bs-accordion-active-bg: #eaf4ff;
+  --bs-accordion-active-color: #111111;
 }
 
 form {
   background-color: #f1f5f9;
   padding: 16px;
   border-radius: 12px;
+}
+
+.campo-formulario {
+  border-color: #64748b;
 }
 
 .preguntas-bmx details {
@@ -395,12 +373,4 @@ form {
   form {
     padding: 32px;
   }
-}
-.form-control, .form-select {
-  border-color: #64748b;
-}
-
-.form-control:focus-visible, .form-select:focus-visible, .accordion-button:focus-visible {
-  outline: 3px solid #174e86;
-  outline-offset: 2px;
 }

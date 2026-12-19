@@ -1,21 +1,21 @@
+
 @use "../utilities/variables";
-.btn-primary {
-    background-color: variables.$color-fondo;
-    border-color: variables.$color-fondo;
-    &:hover, &:focus {
-        background-color: variables.$color-acento;
-        border-color: variables.$color-acento;
-        color: variables.$color-fondo;
-    }
-}
-.btn-primary:disabled {
-    background-color: variables.$color-fondo;
-    border-color: variables.$color-fondo;
-    color: variables.$color-blanco;
-    opacity: 1;
-}
-.btn-primary:active, .btn-primary:focus-visible {
-    background-color: variables.$color-fondo;
-    color: variables.$color-blanco;
-    border-color: variables.$color-fondo;
+
+// Personalización de botones mediante una clase propia.
+.boton-principal {
+  --bs-btn-color: #{variables.$color-blanco};
+  --bs-btn-bg: #{variables.$color-fondo};
+  --bs-btn-border-color: #{variables.$color-fondo};
+
+  --bs-btn-hover-color: #{variables.$color-fondo};
+  --bs-btn-hover-bg: #{variables.$color-acento};
+  --bs-btn-hover-border-color: #{variables.$color-fondo};
+
+  --bs-btn-active-color: #{variables.$color-blanco};
+  --bs-btn-active-bg: #{variables.$color-fondo};
+  --bs-btn-active-border-color: #{variables.$color-fondo};
+
+  --bs-btn-disabled-color: #{variables.$color-blanco};
+  --bs-btn-disabled-bg: #{variables.$color-fondo};
+  --bs-btn-disabled-border-color: #{variables.$color-fondo};
 }

@@ -1,11 +1,23 @@
 /* Entrega 9 - BMX */
+
+// Bootstrap conserva sus utilidades y declaraciones originales,
+// incluido el uso interno de !important.
+// Los estilos propios utilizan clases y especificidad CSS.
+
+// Variables y mixins.
 @use "utilities/variables";
 @use "utilities/mixins";
+
+// Tipografía y estilos generales.
 @use "base/tipografia";
 @use "base/base";
+
+// Estructura del sitio.
 @use "layout/header";
 @use "layout/nav";
 @use "layout/footer";
+
+// Componentes.
 @use "components/carousel";
 @use "components/cards";
 @use "components/buttons";

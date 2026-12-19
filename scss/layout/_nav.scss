@@ -1,16 +1,31 @@
 @use "../utilities/variables";
-.navbar {
-    background-color: variables.$color-fondo;
-    &-brand {
-        color: variables.$color-blanco;
-        &:hover, &:focus { color: variables.$color-acento; }
+
+// Personalización del menú mediante clases propias.
+.menu-principal {
+  background-color: variables.$color-fondo;
+
+  .menu-marca {
+    color: variables.$color-blanco;
+
+    &:hover {
+      color: variables.$color-acento;
     }
-    .nav-link {
-        color: variables.$color-blanco;
-        &:hover, &:focus { color: variables.$color-acento; }
-        &.active { color: variables.$color-acento; }
+  }
+
+  .menu-enlace {
+    color: variables.$color-blanco;
+
+    &:hover {
+      color: variables.$color-acento;
     }
-    &-toggler { background-color: variables.$color-blanco; }
+
+    // Identificación visual de la página actual.
+    &[aria-current="page"] {
+      color: variables.$color-acento;
+    }
+  }
+
+  .menu-boton {
+    background-color: variables.$color-blanco;
+  }
 }
-.navbar a:focus-visible { outline-color: variables.$color-blanco; }
-.navbar-toggler:focus-visible { outline-color: variables.$color-blanco; }
