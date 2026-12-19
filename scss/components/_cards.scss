@@ -1,31 +1,31 @@
-
 @use "../utilities/variables";
 @use "../utilities/mixins";
 @use "../utilities/extends";
 
-// Reutilización de la estructura común mediante extend.
-.card {
+// Personalización de tarjetas mediante clases propias.
+.tarjeta-bmx {
   @extend %panel;
   transition: transform 300ms ease-out, box-shadow 300ms ease-out;
+}
 
-  &-title {
-    color: variables.$color-fondo;
-    font-weight: 700;
-  }
+.titulo-tarjeta {
+  color: variables.$color-fondo;
+  font-weight: 700;
+}
 
-  &-img-top {
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-  }
+.imagen-tarjeta {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
 }
 
 @media (hover: hover) {
-  .card:hover {
+  .tarjeta-bmx:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
   }
 }
 
+// Reutilización de estructuras mediante extend.
 .bloque-destacado {
   @extend %panel;
   background-color: variables.$color-suave;
@@ -49,15 +49,16 @@
   border-radius: variables.$radio;
 }
 
-.cronologia .card {
+// Variaciones visuales según la sección.
+.cronologia .tarjeta-bmx {
   border-left: 4px solid variables.$color-acento;
 }
 
-.recorrido .card {
+.recorrido .tarjeta-bmx {
   border-top: 4px solid variables.$color-acento;
 }
 
-.modalidades .card {
+.modalidades .tarjeta-bmx {
   background-color: variables.$color-suave;
 }
 
@@ -82,9 +83,13 @@ form,
   padding: variables.$espacio;
 }
 
-// Mixin parametrizado para centrar el contenido de los enlaces.
-.card-body .btn {
-  @include mixins.centrar-flex(center, center, row);
+// Aplicación del mixin sobre clases propias.
+.contenido-tarjeta {
+  @include mixins.centrar-flex(flex-start, stretch, column);
+
+  .boton-principal {
+    @include mixins.centrar-flex(center, center, row);
+  }
 }
 
 .preguntas-bmx details {
@@ -124,12 +129,12 @@ form,
 
 // Respeta la preferencia de movimiento reducido.
 @media (prefers-reduced-motion: reduce) {
-  .card {
+  .tarjeta-bmx {
     transition: none;
-  }
 
-  .card:hover {
-    transform: none;
+    &:hover {
+      transform: none;
+    }
   }
 
   .portada {

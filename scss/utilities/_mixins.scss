@@ -1,8 +1,11 @@
-
-// Mixin parametrizado para diferentes distribuciones Flexbox.
-@mixin centrar-flex($horizontal: center, $vertical: center, $direccion: row) {
+// Mixin parametrizado para distintas distribuciones Flexbox.
+@mixin centrar-flex(
+  $horizontal: center,
+  $vertical: center,
+  $direccion: row
+) {
   display: flex;
-  flex-direction: $direccion;
   justify-content: $horizontal;
   align-items: $vertical;
+  flex-direction: $direccion;
 }
