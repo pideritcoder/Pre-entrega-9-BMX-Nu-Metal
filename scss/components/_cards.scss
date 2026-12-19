@@ -1,70 +1,138 @@
+
 @use "../utilities/variables";
 @use "../utilities/mixins";
-%panel {
-    border: 1px solid variables.$color-borde-card;
-    border-radius: variables.$radio;
-}
+@use "../utilities/extends";
+
+// Reutilización de la estructura común mediante extend.
 .card {
-    @extend %panel;
-    transition: transform 300ms ease-out, box-shadow 300ms ease-out;
-    &-title { color: variables.$color-fondo; font-weight: 700; }
-    &-img-top { aspect-ratio: 16 / 10; object-fit: cover; }
-}
-@media (hover: hover) {
-    .card:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); }
-}
-.bloque-destacado {
-    @extend %panel;
-    background-color: variables.$color-suave;
-    padding: variables.$espacio * 2;
-}
-.video-bmx, .galeria-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: variables.$espacio * 2;
-    align-items: center;
-}
-.video-bmx img, .galeria-grid img {
-    width: 100%;
-    aspect-ratio: 16 / 9;
+  @extend %panel;
+  transition: transform 300ms ease-out, box-shadow 300ms ease-out;
+
+  &-title {
+    color: variables.$color-fondo;
+    font-weight: 700;
+  }
+
+  &-img-top {
+    aspect-ratio: 16 / 10;
     object-fit: cover;
-    border-radius: variables.$radio;
-}
-.cronologia .card { border-left: 4px solid variables.$color-acento; }
-.recorrido .card { border-top: 4px solid variables.$color-acento; }
-.modalidades .card { background-color: variables.$color-suave; }
-@media (min-width: 768px) {
-    .video-bmx, .galeria-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (min-width: 1024px) {
-    .bloque-destacado { padding: variables.$espacio * 3; }
-}
-@media (prefers-reduced-motion: reduce) {
-    .card { transition: none; }
-    .card:hover { transform: none; }
-}
-.video-bmx iframe {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    aspect-ratio: 16 / 9;
-    border: 0;
-    border-radius: variables.$radio;
+  }
 }
 
-/* Paneles que comparten el mismo borde y radio */
-.galeria-grid figure, form, .preguntas-bmx details {
-    @extend %panel;
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  }
 }
-.galeria-grid figure { padding: variables.$espacio; }
-.card-body .btn { @include mixins.centrar-flex(center, center); }
-.preguntas-bmx details { margin-bottom: 0.75rem; }
+
+.bloque-destacado {
+  @extend %panel;
+  background-color: variables.$color-suave;
+  padding: variables.$espacio * 2;
+}
+
+// Distribución mediante CSS Grid con enfoque Mobile First.
+.video-bmx,
+.galeria-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: variables.$espacio * 2;
+  align-items: center;
+}
+
+.video-bmx img,
+.galeria-grid img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: variables.$radio;
+}
+
+.cronologia .card {
+  border-left: 4px solid variables.$color-acento;
+}
+
+.recorrido .card {
+  border-top: 4px solid variables.$color-acento;
+}
+
+.modalidades .card {
+  background-color: variables.$color-suave;
+}
+
+// Videos adaptables al ancho de su contenedor.
+.video-bmx iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: variables.$radio;
+}
+
+// Paneles que comparten las mismas propiedades.
+.galeria-grid figure,
+form,
+.preguntas-bmx details {
+  @extend %panel;
+}
+
+.galeria-grid figure {
+  padding: variables.$espacio;
+}
+
+// Mixin parametrizado para centrar el contenido de los enlaces.
+.card-body .btn {
+  @include mixins.centrar-flex(center, center, row);
+}
+
+.preguntas-bmx details {
+  margin-bottom: 12px;
+}
+
+// Animación personalizada mediante keyframes.
 @keyframes entrada-portada {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
-.portada { animation: entrada-portada 400ms ease-out; }
+
+.portada {
+  animation: entrada-portada 400ms ease-out;
+}
+
+// Adaptación progresiva a pantallas de mayor tamaño.
+@media (min-width: 768px) {
+  .video-bmx,
+  .galeria-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .bloque-destacado {
+    padding: variables.$espacio * 3;
+  }
+}
+
+// Respeta la preferencia de movimiento reducido.
 @media (prefers-reduced-motion: reduce) {
-    .portada { animation: none; }
-    .animate__animated { animation: none !important; }
+  .card {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+
+  .portada {
+    animation: none;
+  }
 }

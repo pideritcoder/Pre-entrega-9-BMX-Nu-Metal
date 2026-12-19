@@ -1,9 +1,12 @@
+
 @use "../utilities/variables";
 @use "../utilities/mixins";
+
+// Distribución vertical mediante un mixin parametrizado.
 footer {
-    @include mixins.centrar-flex(center, center);
-    background-color: variables.$color-fondo;
-    color: variables.$color-blanco;
-    padding: variables.$espacio * 2;
-    text-align: center;
+  @include mixins.centrar-flex(center, center, column);
+  background-color: variables.$color-fondo;
+  color: variables.$color-blanco;
+  padding: variables.$espacio * 2;
+  text-align: center;
 }

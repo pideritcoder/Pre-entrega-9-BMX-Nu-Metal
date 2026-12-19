@@ -1,14 +1,19 @@
-/* Valores reutilizables */
+
+ // Colores reutilizables para mantener una identidad visual uniforme.
 $color-fondo: #111111;
 $color-blanco: #ffffff;
 $color-texto: #222222;
 $color-acento: #4da3ff;
 $color-borde-card: #dddddd;
 $color-acordeon-activo: #eaf4ff;
-$fuente-principal: "Roboto", sans-serif;
-$interlineado: 1.6;
-$espacio: 1rem;
-$radio: 0.75rem;
 $color-suave: #f1f5f9;
 $color-enlace: #174e86;
 $color-control: #64748b;
+
+// Tipografía e interlineado general del sitio.
+$fuente-principal: "Roboto", sans-serif;
+$interlineado: 1.6;
+
+// PX para espaciados y dimensiones del Box Model.
+$espacio: 16px;
+$radio: 12px;
