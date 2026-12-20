@@ -2,14 +2,14 @@
 @use "../utilities/variables";
 @use "../utilities/mixins";
 
-// Personalización del carrusel mediante clases propias.
+// Imágenes del carrusel.
 .diapositiva-bmx img {
   width: 100%;
   height: 240px;
   object-fit: cover;
 }
 
-// Fondo oscuro para favorecer la legibilidad del texto.
+// Textos del carrusel.
 .texto-carrusel {
   bottom: 48px;
   background-color: variables.$color-fondo;
@@ -28,12 +28,11 @@
   }
 }
 
-// Distribución de los controles mediante un mixin.
+// Controles de navegación.
 .control-carrusel {
   @include mixins.centrar-flex(center, center);
   opacity: 1;
 
-  // Indicador visible para la navegación por teclado.
   &:focus-visible {
     outline: 3px solid variables.$color-blanco;
     outline-offset: -4px;
@@ -41,13 +40,14 @@
   }
 }
 
+// Iconos de navegación.
 .icono-carrusel {
   background-color: variables.$color-fondo;
   border-radius: 50%;
   background-size: 65%;
 }
 
-// Indicadores con contraste sobre las imágenes.
+// Indicadores de diapositivas.
 .indicadores-carrusel {
   margin-bottom: 8px;
 
@@ -57,14 +57,14 @@
   }
 }
 
-// Adaptación a pantallas de tablet.
+// Adaptación para tablets.
 @media (min-width: 768px) {
   .diapositiva-bmx img {
     height: 340px;
   }
 }
 
-// Adaptación a pantallas de escritorio.
+// Adaptación para computadores.
 @media (min-width: 1024px) {
   .diapositiva-bmx img {
     height: 420px;

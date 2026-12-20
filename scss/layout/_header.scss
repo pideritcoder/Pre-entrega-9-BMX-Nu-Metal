@@ -1,11 +1,12 @@
+
 @use "../utilities/variables";
 
-// Estilo general del encabezado.
+// Encabezado del sitio.
 header {
   border-bottom: 3px solid variables.$color-acento;
 }
 
-// Portada con colores y espaciados reutilizables.
+// Portada principal.
 .portada {
   padding: variables.$espacio;
   background: linear-gradient(
@@ -16,36 +17,14 @@ header {
   border-radius: variables.$radio;
 }
 
-// PX para bordes y espaciados del Box Model.
-.introduccion-historia {
-  border-left: 4px solid variables.$color-acento;
-  padding-left: 8px;
-}
-
-// Proporciones uniformes para las imágenes.
-.introduccion-freestyle img,
-.introduccion-race img,
-.introduccion-contacto img {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-}
-
-// Adaptación progresiva mediante Mobile First.
+// Adaptación para tablets.
 @media (min-width: 768px) {
   .portada {
     padding: variables.$espacio * 2;
   }
-
-  .introduccion-freestyle > div:first-child {
-    order: 2;
-  }
-
-  .introduccion-contacto > div:first-child {
-    order: 2;
-  }
 }
 
+// Adaptación para computadores.
 @media (min-width: 1024px) {
   .portada {
     padding: variables.$espacio * 3;

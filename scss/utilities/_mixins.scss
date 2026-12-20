@@ -1,4 +1,5 @@
-// Mixin parametrizado para distintas distribuciones Flexbox.
+
+// Distribución de elementos mediante Flexbox.
 @mixin centrar-flex(
   $horizontal: center,
   $vertical: center,
@@ -8,4 +9,11 @@
   justify-content: $horizontal;
   align-items: $vertical;
   flex-direction: $direccion;
+}
+
+// Imágenes adaptables con distintas proporciones.
+@mixin imagen-adaptable($ancho: 16, $alto: 9) {
+  width: 100%;
+  aspect-ratio: #{$ancho} / #{$alto};
+  object-fit: cover;
 }

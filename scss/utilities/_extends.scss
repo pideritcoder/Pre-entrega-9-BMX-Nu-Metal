@@ -1,7 +1,7 @@
 
 @use "variables";
 
-// Estructura común reutilizable mediante placeholder y extend.
+// Bordes compartidos por tarjetas, galerías y formularios.
 %panel {
   border: 1px solid variables.$color-borde-card;
   border-radius: variables.$radio;

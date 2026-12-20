@@ -1,4 +1,4 @@
-/* Entrega 9 - BMX */
+/* Entrega 9 - BMX y Nu Metal */
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
 h1,
 h2,
@@ -41,6 +41,9 @@ main img {
 main section {
   margin-bottom: 48px;
 }
+main a:not(.btn) {
+  color: #174e86;
+}
 
 figure {
   margin: 0;
@@ -50,20 +53,6 @@ figcaption {
   margin-top: 8px;
   color: #475569;
   font-size: 0.9rem;
-}
-
-@media (min-width: 768px) {
-  main {
-    padding-top: 48px;
-  }
-}
-@media (min-width: 1024px) {
-  main {
-    padding-top: 64px;
-  }
-}
-main a:not(.btn) {
-  color: #174e86;
 }
 
 .salto-contenido {
@@ -79,6 +68,16 @@ main a:not(.btn) {
   top: 16px;
 }
 
+@media (min-width: 768px) {
+  main {
+    padding-top: 48px;
+  }
+}
+@media (min-width: 1024px) {
+  main {
+    padding-top: 64px;
+  }
+}
 header {
   border-bottom: 3px solid #4da3ff;
 }
@@ -89,28 +88,9 @@ header {
   border-radius: 12px;
 }
 
-.introduccion-historia {
-  border-left: 4px solid #4da3ff;
-  padding-left: 8px;
-}
-
-.introduccion-freestyle img,
-.introduccion-race img,
-.introduccion-contacto img {
-  width: 100%;
-  aspect-ratio: 16/10;
-  object-fit: cover;
-}
-
 @media (min-width: 768px) {
   .portada {
     padding: 32px;
-  }
-  .introduccion-freestyle > div:first-child {
-    order: 2;
-  }
-  .introduccion-contacto > div:first-child {
-    order: 2;
   }
 }
 @media (min-width: 1024px) {
@@ -123,12 +103,14 @@ header {
 }
 .menu-principal .menu-marca {
   color: #ffffff;
+  transition: color 300ms ease;
 }
 .menu-principal .menu-marca:hover {
   color: #4da3ff;
 }
 .menu-principal .menu-enlace {
   color: #ffffff;
+  transition: color 300ms ease;
 }
 .menu-principal .menu-enlace:hover {
   color: #4da3ff;
@@ -140,6 +122,12 @@ header {
   background-color: #ffffff;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .menu-principal .menu-marca,
+  .menu-principal .menu-enlace {
+    transition: none;
+  }
+}
 footer {
   display: flex;
   justify-content: center;
@@ -211,8 +199,7 @@ footer {
   }
 }
 .tarjeta-bmx, .bloque-destacado, .galeria-grid figure,
-form,
-.preguntas-bmx details {
+form {
   border: 1px solid #dddddd;
   border-radius: 12px;
 }
@@ -227,6 +214,7 @@ form,
 }
 
 .imagen-tarjeta {
+  width: 100%;
   aspect-ratio: 16/10;
   object-fit: cover;
 }
@@ -249,25 +237,12 @@ form,
   gap: 32px;
   align-items: center;
 }
-
 .video-bmx img,
 .galeria-grid img {
   width: 100%;
   aspect-ratio: 16/9;
   object-fit: cover;
   border-radius: 12px;
-}
-
-.cronologia .tarjeta-bmx {
-  border-left: 4px solid #4da3ff;
-}
-
-.recorrido .tarjeta-bmx {
-  border-top: 4px solid #4da3ff;
-}
-
-.modalidades .tarjeta-bmx {
-  background-color: #f1f5f9;
 }
 
 .video-bmx iframe {
@@ -294,10 +269,6 @@ form,
   justify-content: center;
   align-items: center;
   flex-direction: row;
-}
-
-.preguntas-bmx details {
-  margin-bottom: 12px;
 }
 
 @keyframes entrada-portada {
@@ -349,14 +320,24 @@ form,
   --bs-btn-disabled-color: #ffffff;
   --bs-btn-disabled-bg: #111111;
   --bs-btn-disabled-border-color: #111111;
+  transition: color 300ms ease, background-color 300ms ease, border-color 300ms ease;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .boton-principal {
+    transition: none;
+  }
+}
 .boton-acordeon {
   --bs-accordion-active-bg: #eaf4ff;
   --bs-accordion-active-color: #111111;
 }
+.boton-acordeon:focus-visible {
+  outline: 2px solid #174e86;
+  outline-offset: -3px;
+}
 
-form {
+.formulario-contacto {
   background-color: #f1f5f9;
   padding: 16px;
   border-radius: 12px;
@@ -365,20 +346,12 @@ form {
 .campo-formulario {
   border-color: #64748b;
 }
-
-.preguntas-bmx details {
-  padding: 16px;
-}
-.preguntas-bmx details summary {
-  font-weight: 700;
-  cursor: pointer;
-}
-.preguntas-bmx details p {
-  margin: 16px 0 0;
+.campo-formulario:focus {
+  border-color: #174e86;
 }
 
 @media (min-width: 768px) {
-  form {
+  .formulario-contacto {
     padding: 32px;
   }
 }

@@ -1,11 +1,13 @@
+
 @use "../utilities/variables";
 
-// Personalización del menú mediante clases propias.
+// Menú principal del sitio.
 .menu-principal {
   background-color: variables.$color-fondo;
 
   .menu-marca {
     color: variables.$color-blanco;
+    transition: color variables.$duracion-transicion ease;
 
     &:hover {
       color: variables.$color-acento;
@@ -14,12 +16,12 @@
 
   .menu-enlace {
     color: variables.$color-blanco;
+    transition: color variables.$duracion-transicion ease;
 
     &:hover {
       color: variables.$color-acento;
     }
 
-    // Identificación visual de la página actual.
     &[aria-current="page"] {
       color: variables.$color-acento;
     }
@@ -27,5 +29,15 @@
 
   .menu-boton {
     background-color: variables.$color-blanco;
+  }
+}
+
+// Preferencias de movimiento del usuario.
+@media (prefers-reduced-motion: reduce) {
+  .menu-principal {
+    .menu-marca,
+    .menu-enlace {
+      transition: none;
+    }
   }
 }

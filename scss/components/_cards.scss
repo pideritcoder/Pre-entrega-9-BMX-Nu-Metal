@@ -1,11 +1,14 @@
+
 @use "../utilities/variables";
 @use "../utilities/mixins";
 @use "../utilities/extends";
 
-// Personalización de tarjetas mediante clases propias.
+// Tarjetas de contenido.
 .tarjeta-bmx {
   @extend %panel;
-  transition: transform 300ms ease-out, box-shadow 300ms ease-out;
+  transition:
+    transform variables.$duracion-transicion ease-out,
+    box-shadow variables.$duracion-transicion ease-out;
 }
 
 .titulo-tarjeta {
@@ -14,10 +17,10 @@
 }
 
 .imagen-tarjeta {
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  @include mixins.imagen-adaptable(16, 10);
 }
 
+// Efecto al pasar el cursor.
 @media (hover: hover) {
   .tarjeta-bmx:hover {
     transform: translateY(-3px);
@@ -25,44 +28,28 @@
   }
 }
 
-// Reutilización de estructuras mediante extend.
+// Bloques de contenido destacado.
 .bloque-destacado {
   @extend %panel;
   background-color: variables.$color-suave;
   padding: variables.$espacio * 2;
 }
 
-// Distribución mediante CSS Grid con enfoque Mobile First.
+// Distribución de videos y galerías.
 .video-bmx,
 .galeria-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: variables.$espacio * 2;
   align-items: center;
+
+  img {
+    @include mixins.imagen-adaptable(16, 9);
+    border-radius: variables.$radio;
+  }
 }
 
-.video-bmx img,
-.galeria-grid img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: variables.$radio;
-}
-
-// Variaciones visuales según la sección.
-.cronologia .tarjeta-bmx {
-  border-left: 4px solid variables.$color-acento;
-}
-
-.recorrido .tarjeta-bmx {
-  border-top: 4px solid variables.$color-acento;
-}
-
-.modalidades .tarjeta-bmx {
-  background-color: variables.$color-suave;
-}
-
-// Videos adaptables al ancho de su contenedor.
+// Videos adaptables.
 .video-bmx iframe {
   display: block;
   width: 100%;
@@ -72,10 +59,9 @@
   border-radius: variables.$radio;
 }
 
-// Paneles que comparten las mismas propiedades.
+// Bordes compartidos.
 .galeria-grid figure,
-form,
-.preguntas-bmx details {
+form {
   @extend %panel;
 }
 
@@ -83,7 +69,7 @@ form,
   padding: variables.$espacio;
 }
 
-// Aplicación del mixin sobre clases propias.
+// Distribución del contenido de las tarjetas.
 .contenido-tarjeta {
   @include mixins.centrar-flex(flex-start, stretch, column);
 
@@ -92,11 +78,7 @@ form,
   }
 }
 
-.preguntas-bmx details {
-  margin-bottom: 12px;
-}
-
-// Animación personalizada mediante keyframes.
+// Animación propia de la portada.
 @keyframes entrada-portada {
   from {
     opacity: 0;
@@ -110,10 +92,10 @@ form,
 }
 
 .portada {
-  animation: entrada-portada 400ms ease-out;
+  animation: entrada-portada variables.$duracion-animacion ease-out;
 }
 
-// Adaptación progresiva a pantallas de mayor tamaño.
+// Adaptación para tablets.
 @media (min-width: 768px) {
   .video-bmx,
   .galeria-grid {
@@ -121,13 +103,14 @@ form,
   }
 }
 
+// Adaptación para computadores.
 @media (min-width: 1024px) {
   .bloque-destacado {
     padding: variables.$espacio * 3;
   }
 }
 
-// Respeta la preferencia de movimiento reducido.
+// Preferencias de movimiento del usuario.
 @media (prefers-reduced-motion: reduce) {
   .tarjeta-bmx {
     transition: none;

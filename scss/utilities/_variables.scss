@@ -1,5 +1,5 @@
 
- // Colores reutilizables para mantener una identidad visual uniforme.
+// Colores del sitio.
 $color-fondo: #111111;
 $color-blanco: #ffffff;
 $color-texto: #222222;
@@ -9,11 +9,16 @@ $color-acordeon-activo: #eaf4ff;
 $color-suave: #f1f5f9;
 $color-enlace: #174e86;
 $color-control: #64748b;
+$color-secundario: #475569;
 
-// Tipografía e interlineado general del sitio.
+// Tipografía.
 $fuente-principal: "Roboto", sans-serif;
 $interlineado: 1.6;
 
-// PX para espaciados y dimensiones del Box Model.
+// Espaciados y bordes.
 $espacio: 16px;
 $radio: 12px;
+
+// Animaciones y transiciones.
+$duracion-transicion: 300ms;
+$duracion-animacion: 400ms;

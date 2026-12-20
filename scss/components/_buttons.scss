@@ -18,4 +18,16 @@
   --bs-btn-disabled-color: #{variables.$color-blanco};
   --bs-btn-disabled-bg: #{variables.$color-fondo};
   --bs-btn-disabled-border-color: #{variables.$color-fondo};
+
+  transition:
+    color variables.$duracion-transicion ease,
+    background-color variables.$duracion-transicion ease,
+    border-color variables.$duracion-transicion ease;
+}
+
+// Preferencias de movimiento del usuario.
+@media (prefers-reduced-motion: reduce) {
+  .boton-principal {
+    transition: none;
+  }
 }

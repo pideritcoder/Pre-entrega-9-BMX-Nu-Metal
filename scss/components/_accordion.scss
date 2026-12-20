@@ -1,7 +1,13 @@
+
 @use "../utilities/variables";
 
 // Personalización del acordeón mediante una clase propia.
 .boton-acordeon {
   --bs-accordion-active-bg: #{variables.$color-acordeon-activo};
   --bs-accordion-active-color: #{variables.$color-fondo};
+
+  &:focus-visible {
+    outline: 2px solid variables.$color-enlace;
+    outline-offset: -3px;
+  }
 }

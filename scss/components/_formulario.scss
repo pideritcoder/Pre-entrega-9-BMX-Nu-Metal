@@ -1,34 +1,25 @@
+
 @use "../utilities/variables";
 
-// Estilos generales del formulario.
-form {
+// Formulario de contacto.
+.formulario-contacto {
   background-color: variables.$color-suave;
   padding: variables.$espacio;
   border-radius: variables.$radio;
 }
 
-// Personalización de campos mediante una clase propia.
+// Campos del formulario.
 .campo-formulario {
   border-color: variables.$color-control;
-}
 
-// Preguntas frecuentes.
-.preguntas-bmx details {
-  padding: variables.$espacio;
-
-  summary {
-    font-weight: 700;
-    cursor: pointer;
-  }
-
-  p {
-    margin: variables.$espacio 0 0;
+  &:focus {
+    border-color: variables.$color-enlace;
   }
 }
 
-// Adaptación del formulario a pantallas más amplias.
+// Adaptación para tablets y computadores.
 @media (min-width: 768px) {
-  form {
+  .formulario-contacto {
     padding: variables.$espacio * 2;
   }
 }
