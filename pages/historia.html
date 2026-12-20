@@ -1,522 +1,1082 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conoce la historia del BMX, sus orígenes en los años 70, la evolución del Freestyle, el reconocimiento olímpico y el crecimiento de su comunidad urbana.">
-    <title>Historia del BMX: origen, evolución y cultura urbana</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora la historia del BMX y el Nu Metal desde sus orígenes hasta la actualidad, sus principales acontecimientos, álbumes musicales y evolución dentro de la cultura urbana.">
+  <title>Historia del BMX y Nu Metal | Orígenes y evolución</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Animate.css -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
-    <!-- CSS personalizado -->
-    <link rel="stylesheet" href="../css/style.css">
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
-    <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+  <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
 
-    <!-- Encabezado y navegación -->
-    <header>
-        <nav class="navbar menu-principal navbar-expand-lg" aria-label="Navegación principal">
-            <div class="container">
+  <!-- Encabezado y navegación -->
+  <header>
+    <nav class="navbar menu-principal navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand menu-marca" href="../index.html">
+          BMX &amp; Nu Metal
+        </a>
 
-                <a class="navbar-brand menu-marca" href="../index.html">BMX</a>
+        <button class="navbar-toggler menu-boton"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-                <button class="navbar-toggler menu-boton" type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#menu"
-                        aria-controls="menu"
-                        aria-expanded="false"
-                        aria-label="Abrir menú">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link menu-enlace" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link menu-enlace active" href="historia.html" aria-current="page">Historia</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link menu-enlace" href="urbanstyle.html">Urban Style</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link menu-enlace" href="urbanracing.html">Urban Racing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link menu-enlace" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-                <div class="collapse navbar-collapse" id="menu">
-                    <ul class="navbar-nav ms-auto">
+  <main class="container" id="contenido">
 
-                        <li class="nav-item">
-                            <a class="nav-link menu-enlace" href="../index.html">Inicio</a>
-                        </li>
+    <!-- Portada histórica -->
+    <section class="mb-5">
+      <p class="text-uppercase fw-bold">
+        Deporte, música y generaciones
+      </p>
 
-                        <li class="nav-item">
-                            <a class="nav-link menu-enlace active" aria-current="page" href="historia.html">Historia</a>
-                        </li>
+      <h1 class="animate__animated animate__fadeIn">
+        Historia del BMX y Nu Metal: de las pistas de tierra a los grandes escenarios
+      </h1>
 
-                        <li class="nav-item">
-                            <a class="nav-link menu-enlace" href="freestyle.html">Freestyle</a>
-                        </li>
+      <p class="lead">
+        Un recorrido por dos movimientos que transformaron
+        la manera de entender el deporte, la música y la
+        expresión juvenil.
+      </p>
 
-                        <li class="nav-item">
-                            <a class="nav-link menu-enlace" href="race.html">Race</a>
-                        </li>
+      <div class="galeria-grid">
 
-                        <li class="nav-item">
-                            <a class="nav-link menu-enlace" href="contacto.html">Contacto</a>
-                        </li>
+        <figure class="animate__animated animate__fadeInUp">
+          <img src="../img/historia/bmx-historia-origen.jpg"
+               alt="Fotografía histórica de jóvenes corredores de BMX con cascos y bicicletas numeradas"
+               class="img-fluid rounded">
 
-                    </ul>
-                </div>
+          <figcaption>
+            BMX: una historia que comenzó sobre dos ruedas.
+          </figcaption>
+        </figure>
 
+        <figure class="animate__animated animate__fadeInUp">
+          <img src="../img/historia/nu-metal-historia-1990.jpg"
+               alt="Artista con los brazos extendidos frente a una multitud durante un concierto al aire libre"
+               class="img-fluid rounded">
+
+          <figcaption>
+            La música como expresión de una generación.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="mt-4">
+        El BMX comenzó a desarrollarse durante los años setenta,
+        mientras que el Nu Metal apareció durante los años noventa.
+        Aunque nacieron en momentos diferentes, ambos movimientos
+        encontraron un lugar importante dentro de la cultura urbana.
+      </p>
+    </section>
+
+    <!-- Navegación por períodos históricos -->
+    <section class="bloque-destacado">
+      <h2>Explora nuestra historia</h2>
+
+      <nav aria-label="Períodos históricos">
+        <ul class="row row-cols-1 row-cols-md-2 g-3 list-unstyled mb-0">
+          <li class="col">
+            <a href="#origenes-bmx">1970-1989: nacimiento del BMX</a>
+          </li>
+          <li class="col">
+            <a href="#decada-noventa">1990-1999: una nueva generación</a>
+          </li>
+          <li class="col">
+            <a href="#discografia">1999-2003: álbumes representativos</a>
+          </li>
+          <li class="col">
+            <a href="#bmx-olimpico">2008-2021: reconocimiento olímpico</a>
+          </li>
+          <li class="col">
+            <a href="#cultura-urbana">Identidad y cultura urbana</a>
+          </li>
+          <li class="col">
+            <a href="#actualidad">El legado en la actualidad</a>
+          </li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- Primera etapa histórica -->
+    <section id="origenes-bmx">
+      <p class="text-uppercase fw-bold">Capítulo 01 | 1970-1989</p>
+
+      <h2>Los primeros años del BMX</h2>
+
+      <article class="video-bmx mb-4">
+
+        <figure>
+          <img src="../img/historia/bmx-historia-decada-1970.jpg"
+               alt="Corredores de BMX en una antigua pista de tierra delimitada por neumáticos"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            Las primeras pistas estaban inspiradas en el motocross.
+          </figcaption>
+        </figure>
+
+        <div>
+          <h3>La influencia del motocross</h3>
+
+          <p>
+            Durante los años setenta, jóvenes de California,
+            Estados Unidos, comenzaron a imitar las competencias
+            de motocross utilizando bicicletas.
+          </p>
+
+          <p>
+            Las pistas de tierra, los saltos y las curvas se
+            convirtieron en elementos fundamentales de esta
+            nueva actividad deportiva.
+          </p>
+
+          <p>
+            De esta práctica surgió el Bicycle Motocross,
+            conocido internacionalmente por sus siglas BMX.
+          </p>
+        </div>
+
+      </article>
+
+      <article class="video-bmx">
+
+        <div>
+          <h3>De las carreras a las acrobacias</h3>
+
+          <p>
+            Durante los años ochenta, algunos ciclistas comenzaron
+            a experimentar con nuevas formas de utilizar sus
+            bicicletas fuera de las pistas de competencia.
+          </p>
+
+          <p>
+            Las rampas, los estacionamientos y los skateparks
+            permitieron desarrollar movimientos que requerían
+            equilibrio, coordinación y creatividad.
+          </p>
+
+          <p>
+            Así fue creciendo el BMX Freestyle, una modalidad
+            donde el estilo personal y la ejecución de trucos
+            adquirieron una gran importancia.
+          </p>
+        </div>
+
+        <figure>
+          <img src="../img/historia/bmx-historia-decada-1980-1990.jpg"
+               alt="Fotografía histórica de un ciclista realizando una acrobacia aérea frente a espectadores"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            El desarrollo de las acrobacias transformó el BMX.
+          </figcaption>
+        </figure>
+
+      </article>
+    </section>
+
+    <!-- Segunda etapa histórica -->
+    <section id="decada-noventa">
+      <p class="text-uppercase fw-bold">Capítulo 02 | 1990-1999</p>
+
+      <h2>Una década de cambios deportivos y musicales</h2>
+
+      <p>
+        Los años noventa fueron importantes para la expansión
+        de los deportes extremos y para la aparición de nuevas
+        propuestas dentro de la música alternativa.
+      </p>
+
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/urbanstyle/bmx-freestyle-street.jpg"
+                 alt="Ciclista de BMX Street realizando un truco sobre una baranda junto a unas escaleras"
+                 class="card-img-top imagen-tarjeta"
+                 loading="lazy">
+
+            <div class="card-body contenido-tarjeta">
+              <h3 class="card-title titulo-tarjeta">
+                La expansión del BMX Street
+              </h3>
+
+              <p>
+                Los ciclistas comenzaron a utilizar elementos
+                de la ciudad como escaleras, barandas, muros
+                y desniveles para desarrollar nuevas técnicas.
+              </p>
+
+              <p>
+                Los videos deportivos y las competencias
+                contribuyeron a difundir el BMX entre jóvenes
+                de diferentes países.
+              </p>
             </div>
-        </nav>
-    </header>
+          </article>
+        </div>
 
-    <!-- Contenido principal -->
-    <main class="container" id="contenido">
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/deftones-banda.jpg"
+                 alt="Fotografía de los integrantes de la banda Deftones"
+                 class="card-img-top imagen-tarjeta"
+                 loading="lazy">
 
-        <!-- Introducción -->
-        <section class="row align-items-center g-4 mb-5 introduccion-historia">
+            <div class="card-body contenido-tarjeta">
+              <h3 class="card-title titulo-tarjeta">
+                El nacimiento del Nu Metal
+              </h3>
 
-            <div class="col-12 col-md-6">
+              <p>
+                Durante los años noventa surgieron bandas
+                que comenzaron a combinar el metal alternativo
+                con elementos del hip hop, el funk y otros
+                estilos musicales.
+              </p>
 
-                <h1 class="animate__animated animate__fadeIn">
-                    Historia del BMX
-                </h1>
-
-                <p>
-                    El BMX, abreviatura de Bicycle Motocross,
-                    surgió en California durante la década de 1970.
-                    Jóvenes ciclistas comenzaron a competir
-                    en bicicletas, inspirándose en las carreras
-                    de motocross.
-                </p>
-
-                <p>
-                    Con el paso de los años, este deporte
-                    se expandió a distintos países y desarrolló
-                    nuevas modalidades, como BMX Race
-                    y BMX Freestyle.
-                </p>
-
+              <p>
+                Korn, Deftones y posteriormente Limp Bizkit
+                fueron parte del desarrollo de una escena
+                que alcanzaría gran popularidad internacional.
+              </p>
             </div>
-
-            <div class="col-12 col-md-6">
-
-                <img src="../img/bmx-historia-origen.jpg"
-                     alt="Grupo de corredores de BMX con cascos y bicicletas numeradas en una carrera antigua"
-                     class="img-fluid rounded animate__animated animate__fadeInUp"
-                     width="1294"
-                     height="728">
-
-            </div>
-
-        </section>
-
-        <!-- Video superior: evolución del BMX Flatland -->
-        <section class="mb-5">
-
-            <h2 class="mb-4">La evolución del BMX Flatland</h2>
-
-            <div class="video-bmx">
-
-                <figure>
-
-                    <iframe
-                        src="https://www.youtube.com/embed/iTpbUHvHeM4?si=3ioXvqi_SjPJk0fj"
-                        title="STAGES - Evolución del BMX Flatland con Yohei Uchino y Chad DeGroot"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen>
-                    </iframe>
-
-                    <figcaption>
-                        STAGES - Red Bull BMX: evolución del Flatland.
-                    </figcaption>
-
-                </figure>
-
-                <div>
-
-                    <p>
-                        STAGES es una producción de Red Bull que
-                        presenta la evolución del BMX Flatland desde
-                        la década de 1980 hasta la época moderna,
-                        protagonizada por Yohei Uchino y Chad DeGroot.
-                    </p>
-
-                    <p>
-                        El video recorre diferentes etapas de esta
-                        modalidad, desde trucos clásicos como el
-                        Cherry Picker y el Scuffing hasta las técnicas
-                        más complejas del Flatland moderno.
-                        Esta evolución refleja la creatividad, el
-                        equilibrio y el dominio de la bicicleta.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Evolución del BMX -->
-        <section class="mb-5 cronologia">
-
-            <h2 class="mb-4">Evolución del BMX</h2>
-
-            <div class="row g-4">
-
-                <!-- Década de 1970 -->
-                <div class="col-12 col-md-6">
-
-                    <article class="card tarjeta-bmx h-100">
-
-                        <img src="../img/bmx-historia-decada-1970.jpg"
-                             alt="Corredores de BMX en una pista de tierra delimitada por neumáticos, en una fotografía en blanco y negro"
-                             class="card-img-top imagen-tarjeta"
-                             loading="lazy">
-
-                        <div class="card-body contenido-tarjeta">
-
-                            <h3 jclass="card-title titulo-tarjeta h5">
-                                Década de 1970
-                            </h3>
-
-                            <p class="card-text">
-                                El BMX surge en California, Estados Unidos,
-                                cuando jóvenes ciclistas comienzan a imitar
-                                las competencias de motocross utilizando
-                                bicicletas en pistas de tierra.
-                            </p>
-
-                            <p class="card-text">
-                                Las primeras carreras impulsaron el desarrollo
-                                de bicicletas resistentes y sentaron las bases
-                                del BMX Race.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-                <!-- Décadas de 1980 y 1990 -->
-                <div class="col-12 col-md-6">
-
-                    <article class="card tarjeta-bmx h-100">
-
-                        <img src="../img/bmx-historia-decada-1980-1990.jpg"
-                             alt="Ciclista BMX realizando una acrobacia aérea en un recinto cubierto frente al público"
-                             class="card-img-top imagen-tarjeta"
-                             loading="lazy">
-
-                        <div class="card-body contenido-tarjeta">
-
-                            <h3 jclass="card-title titulo-tarjeta h5">
-                                Décadas de 1980 y 1990
-                            </h3>
-
-                            <p class="card-text">
-                                El BMX gana popularidad internacional
-                                y el Freestyle se desarrolla como una
-                                modalidad centrada en la creatividad,
-                                los trucos y las acrobacias.
-                            </p>
-
-                            <p class="card-text">
-                                Las exhibiciones, las rampas y los espacios
-                                urbanos permiten que los ciclistas desarrollen
-                                nuevas técnicas y estilos de conducción.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-                <!-- Reconocimiento olímpico -->
-                <div class="col-12 col-md-6">
-
-                    <article class="card tarjeta-bmx h-100">
-
-                        <img src="../img/bmx-historia-2000-2010-olimpico.jpg"
-                             alt="Corredores de BMX Race saltando sobre una pista de tierra con los aros olímpicos al fondo en Pekín 2008"
-                             class="card-img-top imagen-tarjeta"
-                             loading="lazy">
-
-                        <div class="card-body contenido-tarjeta">
-
-                            <h3 jclass="card-title titulo-tarjeta h5">
-                                2000–2010: reconocimiento olímpico
-                            </h3>
-
-                            <p class="card-text">
-                                Durante este período, el BMX continúa
-                                consolidándose como un deporte de
-                                competencia internacional.
-                            </p>
-
-                            <p class="card-text">
-                                En 2008, el BMX Race debuta en los Juegos
-                                Olímpicos de Pekín, alcanzando una mayor
-                                visibilidad y reconocimiento deportivo
-                                a nivel mundial.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-                <!-- Cultura y comunidad -->
-                <div class="col-12 col-md-6">
-
-                    <article class="card tarjeta-bmx h-100">
-
-                        <img src="../img/bmx-historia-2010-2020-comunidad.jpg"
-                             alt="Ciclista BMX realizando un salto junto a una baranda mientras una comunidad de ciclistas observa en un espacio urbano"
-                             class="card-img-top imagen-tarjeta"
-                             loading="lazy">
-
-                        <div class="card-body contenido-tarjeta">
-
-                            <h3 jclass="card-title titulo-tarjeta h5">
-                                2010–2020: cultura y comunidad
-                            </h3>
-
-                            <p class="card-text">
-                                El BMX fortalece su identidad como parte
-                                de la cultura urbana mediante encuentros,
-                                exhibiciones y comunidades de ciclistas.
-                            </p>
-
-                            <p class="card-text">
-                                Los skateparks, las calles y las redes
-                                sociales se convierten en espacios para
-                                compartir experiencias, aprender trucos
-                                y promover el BMX Freestyle.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- BMX en la actualidad -->
-        <section class="mb-5">
-
-            <h2 class="mb-4">El BMX en la actualidad</h2>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Acontecimientos importantes -->
+    <section class="bloque-destacado">
+      <h2>Cuatro acontecimientos que marcaron una época</h2>
+
+      <dl class="row mb-0">
+
+        <dt class="col-md-3">
+          <time datetime="1994">1994</time>
+        </dt>
+        <dd class="col-md-9">
+          Korn publica su primer álbum de estudio, considerado
+          una referencia importante en el desarrollo del Nu Metal.
+        </dd>
+
+        <dt class="col-md-3">
+          <time datetime="1995">1995</time>
+        </dt>
+        <dd class="col-md-9">
+          Se realiza la primera edición de los Extreme Games,
+          conocidos posteriormente como X Games.
+        </dd>
+
+        <dt class="col-md-3">
+          <time datetime="1999">1999</time>
+        </dt>
+        <dd class="col-md-9">
+          Limp Bizkit publica Significant Other y aumenta
+          su reconocimiento dentro de la música alternativa.
+        </dd>
+
+        <dt class="col-md-3">
+          <time datetime="2000">2000</time>
+        </dt>
+        <dd class="col-md-9">
+          Linkin Park publica Hybrid Theory, uno de los discos
+          más representativos de aquella generación.
+        </dd>
+
+      </dl>
+    </section>
+
+    <!-- Colección discográfica -->
+    <section id="discografia">
+      <p class="text-uppercase fw-bold">Capítulo 03 | 1999-2003</p>
+
+      <h2>Siete álbumes que marcaron una generación</h2>
+
+      <p>
+        Entre finales de los años noventa y principios de los
+        dos mil, el Nu Metal y el metal alternativo alcanzaron
+        una gran presencia en radios, canales musicales,
+        festivales y comunidades juveniles.
+      </p>
+
+      <p>
+        Esta selección reúne siete discos que permiten conocer
+        diferentes sonidos e influencias de aquella época.
+      </p>
+
+      <!-- Álbum destacado -->
+      <article class="bloque-destacado">
+        <div class="row align-items-center g-4">
+
+          <figure class="col-12 col-md-5">
+            <img src="../img/nu-metal/limp-bizkit-significant-other-1999.jpg"
+                 alt="Portada del álbum Significant Other de Limp Bizkit"
+                 class="img-fluid rounded w-100"
+                 loading="lazy">
+
+            <figcaption>
+              Significant Other - Limp Bizkit, 1999.
+            </figcaption>
+          </figure>
+
+          <div class="col-12 col-md-7">
+            <p class="fw-bold">Álbum destacado</p>
+
+            <h3>Limp Bizkit - Significant Other</h3>
 
             <p>
-                Actualmente, el BMX es practicado en todo el mundo.
-                Existen competencias profesionales, escuelas
-                deportivas y comunidades de ciclistas que
-                promueven este deporte.
+              Publicado en <time datetime="1999">1999</time>,
+              este álbum consolidó la combinación de guitarras
+              pesadas, rap y elementos electrónicos que
+              caracterizaba a Limp Bizkit.
             </p>
 
             <p>
-                Un nuevo acontecimiento histórico ocurrió en 2021,
-                cuando el BMX Freestyle Park debutó en los Juegos
-                Olímpicos de Tokio 2020, celebrados ese año.
+              La participación de DJ Lethal permitió incorporar
+              sonidos y técnicas relacionadas con la cultura
+              hip hop dentro de una propuesta musical de metal.
             </p>
 
             <p>
-                Mientras BMX Race se enfoca en la velocidad
-                y la competencia, BMX Freestyle destaca
-                por la creatividad y la realización de trucos.
-                Ambas disciplinas forman parte de la cultura
-                del ciclismo moderno.
+              <strong>Canción recomendada:</strong>
+              <cite>Break Stuff</cite>.
             </p>
+          </div>
 
-            <div class="row g-4 mt-2">
+        </div>
+      </article>
 
-                <!-- Tarjeta Race -->
-                <div class="col-12 col-md-6">
+      <!-- Colección de álbumes -->
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 mt-2">
 
-                    <article class="card tarjeta-bmx h-100">
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/deftones-white-pony-2000.jpg"
+                 alt="Portada de White Pony de Deftones con la silueta blanca de un caballo sobre fondo gris"
+                 class="card-img-top img-fluid"
+                 loading="lazy">
 
-                        <img src="../img/bmx-historia-race.jpg"
-                             alt="Competencia de ciclismo BMX Race"
-                             class="card-img-top imagen-tarjeta"
-                             loading="lazy">
+            <div class="card-body contenido-tarjeta">
+              <p class="fw-bold">
+                <time datetime="2000">2000</time>
+              </p>
 
-                        <div class="card-body contenido-tarjeta d-flex flex-column">
+              <h3 class="card-title titulo-tarjeta">White Pony</h3>
 
-                            <h3 jclass="card-title titulo-tarjeta h5">BMX Race</h3>
+              <p><strong>Deftones</strong></p>
 
-                            <p class="card-text">
-                                Una disciplina donde los ciclistas
-                                compiten en pistas con obstáculos
-                                para llegar primero a la meta.
-                            </p>
+              <p>
+                Un álbum que combina guitarras pesadas,
+                sonidos atmosféricos y momentos melódicos,
+                mostrando una evolución musical de la banda.
+              </p>
 
-                            <a href="race.html"
-                               class="btn btn-primary boton-principal mt-auto">
-                                Conocer Race
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-                <!-- Tarjeta Freestyle -->
-                <div class="col-12 col-md-6">
-
-                    <article class="card tarjeta-bmx h-100">
-
-                        <img src="../img/bmx-freestyle-park.jpg"
-                             alt="Ciclista BMX con bicicleta azul realizando una acrobacia aérea sobre rampas frente al público"
-                             class="card-img-top imagen-tarjeta"
-                             loading="lazy">
-
-                        <div class="card-body contenido-tarjeta d-flex flex-column">
-
-                            <h3 jclass="card-title titulo-tarjeta h5">BMX Freestyle</h3>
-
-                            <p class="card-text">
-                                Una modalidad que combina
-                                equilibrio, creatividad y habilidad
-                                para realizar trucos y saltos.
-                            </p>
-
-                            <a href="freestyle.html"
-                               class="btn btn-primary boton-principal mt-auto">
-                                Conocer Freestyle
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
+              <p>
+                <strong>Canción:</strong> <cite>Change</cite>.
+              </p>
             </div>
+          </article>
+        </div>
 
-        </section>
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/linkin-park-hybrid-theory-2000.jpg"
+                 alt="Portada del álbum Hybrid Theory de Linkin Park"
+                 class="card-img-top img-fluid"
+                 loading="lazy">
 
-        <!-- Cultura urbana -->
-        <section class="bloque-destacado">
+            <div class="card-body contenido-tarjeta">
+              <p class="fw-bold">
+                <time datetime="2000">2000</time>
+              </p>
 
-            <h2>De las pistas de tierra a la cultura urbana</h2>
+              <h3 class="card-title titulo-tarjeta">Hybrid Theory</h3>
 
-            <p>
-                La bicicleta pasó de ser una forma de imitar el motocross
-                a convertirse en una herramienta de expresión. Las
-                comunidades de ciclistas desarrollaron espacios de
-                encuentro, estilos propios y nuevas maneras de recorrer
-                la ciudad.
-            </p>
+              <p><strong>Linkin Park</strong></p>
 
-            <p>
-                El diseño de las bicicletas también se adaptó a las
-                necesidades de cada modalidad: las carreras priorizan
-                la aceleración y el Freestyle requiere control en
-                maniobras y aterrizajes.
-            </p>
+              <p>
+                Combina rap, voces melódicas, guitarras
+                distorsionadas y recursos electrónicos.
+                Fue el primer álbum de estudio de la banda.
+              </p>
 
-            <p>
-                La expansión de los parques y las competencias permitió
-                que las disciplinas evolucionaran por caminos distintos.
-                Hoy, la historia del BMX se puede apreciar tanto en una
-                pista de carreras como en un parque de rampas.
-            </p>
-
-        </section>
-
-        <!-- Galería -->
-        <section class="galeria-bmx">
-
-            <h2>Dos caminos de una misma historia</h2>
-
-            <div class="galeria-grid">
-
-                <figure>
-
-                    <img src="../img/bmx-historia-decada-1970.jpg"
-                         alt="Corredores de BMX compitiendo en una pista de tierra rodeada de neumáticos"
-                         class="img-fluid rounded"
-                         width="1200"
-                         height="760"
-                         loading="lazy">
-
-                    <figcaption>
-                        Race: la tradición de competir en circuitos.
-                    </figcaption>
-
-                </figure>
-
-                <figure>
-
-                    <img src="../img/bmx-historia-decada-1980-1990.jpg"
-                         alt="Exhibición de BMX Freestyle con un ciclista realizando una acrobacia aérea frente al público"
-                         class="img-fluid rounded"
-                         width="1200"
-                         height="675"
-                         loading="lazy">
-
-                    <figcaption>
-                        Freestyle: la evolución hacia el estilo libre.
-                    </figcaption>
-
-                </figure>
-
+              <p>
+                <strong>Canción:</strong> <cite>In the End</cite>.
+              </p>
             </div>
+          </article>
+        </div>
 
-        </section>
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/pod-satellite-2001.jpg"
+                 alt="Portada del álbum Satellite de P.O.D."
+                 class="card-img-top img-fluid"
+                 loading="lazy">
 
-        <!-- Video inferior: historia del BMX -->
-        <section class="mb-5">
+            <div class="card-body contenido-tarjeta">
+              <p class="fw-bold">
+                <time datetime="2001">2001</time>
+              </p>
 
-            <h2 class="mb-4">La historia del BMX en video</h2>
+              <h3 class="card-title titulo-tarjeta">Satellite</h3>
 
-            <div class="video-bmx">
+              <p><strong>P.O.D.</strong></p>
 
-                <figure>
+              <p>
+                Una propuesta que incorpora influencias del
+                reggae, el hip hop y el metal, acompañadas
+                de mensajes de esperanza y superación.
+              </p>
 
-                    <iframe
-                        src="https://www.youtube.com/embed/0N3xR5R0VzU?si=fq1a2LnghydvHk8d"
-                        title="Historia del BMX: orígenes y evolución del deporte"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen>
-                    </iframe>
-
-                    <figcaption>
-                        Orígenes y evolución del BMX.
-                    </figcaption>
-
-                </figure>
-
-                <div>
-
-                    <p>
-                        Descubre los orígenes del BMX y su evolución
-                        hasta convertirse en un deporte reconocido
-                        internacionalmente.
-                    </p>
-
-                </div>
-
+              <p>
+                <strong>Canción:</strong> <cite>Alive</cite>.
+              </p>
             </div>
+          </article>
+        </div>
 
-        </section>
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/slipknot-iowa-2001.jpg"
+                 alt="Portada del álbum Iowa de Slipknot"
+                 class="card-img-top img-fluid"
+                 loading="lazy">
 
-    </main>
+            <div class="card-body contenido-tarjeta">
+              <p class="fw-bold">
+                <time datetime="2001">2001</time>
+              </p>
 
-    <!-- Pie de página -->
-    <footer>
-        <p class="mb-0">BMX - Proyecto Desarrollo Web</p>
-    </footer>
+              <h3 class="card-title titulo-tarjeta">Iowa</h3>
 
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+              <p><strong>Slipknot</strong></p>
+
+              <p>
+                Representa una de las propuestas más intensas
+                de la escena, con guitarras pesadas, percusión
+                y una interpretación vocal agresiva.
+              </p>
+
+              <p>
+                <strong>Canción:</strong> <cite>Left Behind</cite>.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/sevendust-animosity-2001.jpg"
+                 alt="Portada del álbum Animosity de Sevendust"
+                 class="card-img-top img-fluid"
+                 loading="lazy">
+
+            <div class="card-body contenido-tarjeta">
+              <p class="fw-bold">
+                <time datetime="2001">2001</time>
+              </p>
+
+              <h3 class="card-title titulo-tarjeta">Animosity</h3>
+
+              <p><strong>Sevendust</strong></p>
+
+              <p>
+                Combina ritmos pesados con voces melódicas
+                y composiciones que exploran diferentes
+                emociones y experiencias personales.
+              </p>
+
+              <p>
+                <strong>Canción:</strong> <cite>Praise</cite>.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/evanescence-fallen-2003.jpg"
+                 alt="Portada del álbum Fallen de Evanescence"
+                 class="card-img-top img-fluid"
+                 loading="lazy">
+
+            <div class="card-body contenido-tarjeta">
+              <p class="fw-bold">
+                <time datetime="2003">2003</time>
+              </p>
+
+              <h3 class="card-title titulo-tarjeta">Fallen</h3>
+
+              <p><strong>Evanescence</strong></p>
+
+              <p>
+                Una propuesta de rock y metal alternativo
+                que combina piano, guitarras y voces melódicas
+                con una atmósfera de influencia gótica.
+              </p>
+
+              <p>
+                <strong>Canción:</strong>
+                <cite>Bring Me to Life</cite>.
+              </p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Evolución de las modalidades -->
+    <section>
+      <h2>El BMX más allá de las competencias</h2>
+
+      <p>
+        Con el paso de los años, el BMX Freestyle desarrolló
+        diferentes modalidades. Cada una aprovecha espacios
+        y obstáculos particulares para realizar acrobacias.
+      </p>
+
+      <div class="galeria-grid">
+
+        <figure>
+          <img src="../img/urbanstyle/bmx-freestyle-flatland.jpg"
+               alt="Ciclista de BMX Flatland manteniendo el equilibrio sobre la rueda delantera"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            Flatland: equilibrio y precisión sobre superficies planas.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="../img/urbanstyle/bmx-freestyle-dirt.jpg"
+               alt="Ciclista con casco verde realizando un salto de BMX sobre una pista de tierra"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            Dirt: creatividad y control durante los saltos.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <article class="mt-4">
+        <h3>Flatland: una disciplina de precisión</h3>
+
+        <div class="video-bmx">
+
+          <figure>
+            <iframe
+              src="https://www.youtube.com/embed/iTpbUHvHeM4"
+              title="Red Bull STAGES: BMX Flatland"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+
+            <figcaption>
+              Una mirada al BMX Flatland y sus posibilidades creativas.
+            </figcaption>
+          </figure>
+
+          <div>
+            <p>
+              El Flatland demuestra que no siempre es necesario
+              contar con grandes rampas para desarrollar trucos
+              complejos sobre una bicicleta.
+            </p>
+
+            <p>
+              Los ciclistas utilizan el equilibrio, la posición
+              del cuerpo y el movimiento de las ruedas para
+              realizar combinaciones de movimientos.
+            </p>
+
+            <p>
+              Esta modalidad representa una de las expresiones
+              más técnicas y creativas del BMX Freestyle.
+            </p>
+
+            <a href="urbanstyle.html"
+               class="btn btn-primary boton-principal">
+              Conocer las modalidades Freestyle
+            </a>
+          </div>
+
+        </div>
+      </article>
+    </section>
+
+    <!-- Reconocimiento olímpico -->
+    <section id="bmx-olimpico">
+      <p class="text-uppercase fw-bold">Capítulo 04 | 2008-2021</p>
+
+      <h2>De las pistas locales a los Juegos Olímpicos</h2>
+
+      <p>
+        El crecimiento internacional del BMX permitió que
+        algunas de sus modalidades alcanzaran reconocimiento
+        dentro de las competencias deportivas más importantes
+        del mundo.
+      </p>
+
+      <article class="video-bmx mb-5">
+
+        <div>
+          <h3>
+            <time datetime="2008">2008</time>: debut olímpico del BMX Race
+          </h3>
+
+          <p>
+            El BMX Race fue incorporado por primera vez
+            al programa olímpico durante los Juegos de
+            Pekín 2008.
+          </p>
+
+          <p>
+            Las competencias reúnen ciclistas que deben
+            superar saltos, curvas y desniveles en el menor
+            tiempo posible.
+          </p>
+
+          <p>
+            Su incorporación permitió mostrar esta disciplina
+            a un público internacional mucho más amplio.
+          </p>
+        </div>
+
+        <figure>
+          <img src="../img/historia/bmx-historia-juegos-olimpicos.jpg"
+               alt="Instalaciones deportivas de BMX durante los Juegos Olímpicos de Pekín 2008"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            Pekín 2008: un acontecimiento histórico para el BMX Race.
+          </figcaption>
+        </figure>
+
+      </article>
+
+      <article class="video-bmx">
+
+        <figure>
+          <img src="../img/urbanstyle/bmx-freestyle-park.jpg"
+               alt="Ciclista realizando una acrobacia aérea sobre las rampas de un skatepark"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            El BMX Park combina dificultad, altura y creatividad.
+          </figcaption>
+        </figure>
+
+        <div>
+          <h3>
+            <time datetime="2021">2021</time>: debut olímpico del Freestyle
+          </h3>
+
+          <p>
+            El BMX Freestyle Park debutó en los Juegos
+            Olímpicos de Tokio 2020, realizados en 2021.
+          </p>
+
+          <p>
+            A diferencia del Race, esta modalidad considera
+            la ejecución de trucos, la dificultad, la creatividad
+            y el aprovechamiento de las rampas.
+          </p>
+
+          <p>
+            Su llegada a los Juegos Olímpicos representó
+            otro paso importante en el reconocimiento
+            internacional del BMX.
+          </p>
+        </div>
+
+      </article>
+
+      <div class="galeria-grid mt-4">
+
+        <figure>
+          <img src="../img/historia/bmx-historia-race.jpg"
+               alt="Corredores de BMX Race durante una competencia deportiva"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            La velocidad y la técnica como elementos del BMX Race.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="../img/historia/bmx-historia-2000-2010-olimpico.jpg"
+               alt="Ciclistas de BMX compitiendo sobre una pista de tierra"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            La evolución de las competencias de BMX.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <a href="urbanracing.html"
+         class="btn btn-primary boton-principal mt-4">
+        Descubrir el BMX Race
+      </a>
+    </section>
+
+    <!-- Identidad y cultura urbana -->
+    <section id="cultura-urbana">
+      <p class="text-uppercase fw-bold">Capítulo 05 | Identidad urbana</p>
+
+      <h2>Una generación con su propio estilo</h2>
+
+      <p>
+        La música, la ropa y los deportes urbanos permitieron
+        que muchos jóvenes encontraran nuevas formas de
+        expresar sus gustos e intereses.
+      </p>
+
+      <p>
+        Dentro de estas comunidades se hicieron populares
+        diferentes estilos de vestimenta, como pantalones
+        anchos, zapatillas deportivas, polerones y jockeys.
+        Sin embargo, cada persona desarrolló su propia identidad.
+      </p>
+
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/linkin-park-banda.jpg"
+                 alt="Integrantes de la banda estadounidense Linkin Park"
+                 class="card-img-top imagen-tarjeta"
+                 loading="lazy">
+
+            <div class="card-body contenido-tarjeta">
+              <h3 class="card-title titulo-tarjeta">
+                Música e identidad juvenil
+              </h3>
+
+              <p>
+                Las canciones de Linkin Park abordaron
+                emociones, conflictos personales y experiencias
+                con las que muchos jóvenes se identificaron.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/slipknot-banda.jpg"
+                 alt="Integrantes de Slipknot durante una presentación musical"
+                 class="card-img-top imagen-tarjeta"
+                 loading="lazy">
+
+            <div class="card-body contenido-tarjeta">
+              <h3 class="card-title titulo-tarjeta">
+                La importancia de la imagen artística
+              </h3>
+
+              <p>
+                Slipknot desarrolló una identidad visual
+                reconocible mediante máscaras, vestuario
+                y una puesta en escena particular.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/sevendust-banda.jpg"
+                 alt="Fotografía de los integrantes de Sevendust"
+                 class="card-img-top imagen-tarjeta"
+                 loading="lazy">
+
+            <div class="card-body contenido-tarjeta">
+              <h3 class="card-title titulo-tarjeta">
+                Diferentes maneras de interpretar el metal
+              </h3>
+
+              <p>
+                Sevendust incorporó contrastes entre voces
+                melódicas, ritmos intensos y guitarras pesadas,
+                aportando diversidad a la escena musical.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card tarjeta-bmx h-100">
+            <img src="../img/nu-metal/evanescence-banda.jpg"
+                 alt="Fotografía de los integrantes de Evanescence"
+                 class="card-img-top imagen-tarjeta"
+                 loading="lazy">
+
+            <div class="card-body contenido-tarjeta">
+              <h3 class="card-title titulo-tarjeta">
+                Nuevas propuestas musicales
+              </h3>
+
+              <p>
+                Evanescence alcanzó reconocimiento mediante
+                una combinación de elementos melódicos,
+                instrumentales y una estética de influencia
+                gótica dentro del rock alternativo.
+              </p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Comparación cultural -->
+    <section class="bloque-destacado">
+      <h2>Dos culturas, diferentes formas de expresión</h2>
+
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle mb-0">
+          <caption>
+            Principales características del BMX y el Nu Metal.
+          </caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Característica</th>
+              <th scope="col">BMX</th>
+              <th scope="col">Nu Metal</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th scope="row">Origen</th>
+              <td>Década de 1970</td>
+              <td>Década de 1990</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Expresión</th>
+              <td>Deportiva</td>
+              <td>Musical</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Herramientas</th>
+              <td>Bicicletas y obstáculos</td>
+              <td>Instrumentos y voces</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Espacios</th>
+              <td>Pistas y skateparks</td>
+              <td>Escenarios y salas de ensayo</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Elementos compartidos</th>
+              <td colspan="2">
+                Creatividad, identidad personal y comunidad.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Historia audiovisual -->
+    <article class="mb-5">
+      <h2>Una historia contada a través de las bicicletas</h2>
+
+      <div class="video-bmx">
+
+        <div>
+          <p>
+            Los registros audiovisuales permiten conocer
+            diferentes etapas del BMX y observar cómo han
+            cambiado las bicicletas, las técnicas y los
+            espacios utilizados por los ciclistas.
+          </p>
+
+          <p>
+            También permiten comprender el trabajo que existe
+            detrás de cada movimiento y la importancia de
+            practicar constantemente para desarrollar nuevas
+            habilidades.
+          </p>
+
+          <p>
+            Conocer la historia del deporte ayuda a valorar
+            el aporte de quienes participaron en su evolución.
+          </p>
+        </div>
+
+        <figure>
+          <iframe
+            src="https://www.youtube.com/embed/0N3xR5R0VzU"
+            title="Video sobre la historia y evolución del BMX"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+
+          <figcaption>
+            Material audiovisual sobre la evolución del BMX.
+          </figcaption>
+        </figure>
+
+      </div>
+    </article>
+
+    <!-- Legado actual -->
+    <section id="actualidad">
+      <p class="text-uppercase fw-bold">Capítulo 06 | Actualidad</p>
+
+      <h2>Una historia que continúa escribiéndose</h2>
+
+      <div class="galeria-grid">
+
+        <figure>
+          <img src="../img/historia/bmx-historia-2010-2020-comunidad.jpg"
+               alt="Participantes y espectadores reunidos durante una actividad de BMX"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            Las comunidades deportivas mantienen vivo el BMX.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="../img/nu-metal/nu-metal-concierto.jpg"
+               alt="Integrantes de P.O.D. actuando frente a una multitud con iluminación azul"
+               class="img-fluid rounded"
+               loading="lazy">
+
+          <figcaption>
+            La música continúa reuniendo a diferentes generaciones.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="mt-4">
+        Actualmente, el BMX sigue presente en competencias,
+        encuentros deportivos y espacios urbanos donde
+        nuevas generaciones aprenden a utilizar sus bicicletas.
+      </p>
+
+      <p>
+        Por su parte, el Nu Metal continúa influyendo en
+        músicos y seguidores que descubren sus canciones
+        mediante plataformas digitales, conciertos y
+        recomendaciones de otras personas.
+      </p>
+
+      <p>
+        Ambas culturas han cambiado con el tiempo, pero
+        conservan elementos importantes como la creatividad,
+        la perseverancia y la búsqueda de un estilo propio.
+      </p>
+    </section>
+
+    <!-- Cierre -->
+    <section class="bloque-destacado text-center">
+      <h2>El pasado nos ayuda a comprender el presente</h2>
+
+      <p>
+        Conocer los orígenes del BMX y del Nu Metal permite
+        comprender cómo una actividad deportiva y una
+        propuesta musical pueden convertirse en movimientos
+        culturales que atraviesan generaciones.
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="../index.html"
+           class="btn btn-primary boton-principal">
+          Volver al inicio
+        </a>
+
+        <a href="urbanstyle.html"
+           class="btn btn-primary boton-principal">
+          Explorar BMX Freestyle
+        </a>
+
+        <a href="contacto.html"
+           class="btn btn-primary boton-principal">
+          Conocer nuestra comunidad
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p class="mb-0">BMX &amp; Nu Metal - Proyecto Desarrollo Web</p>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
