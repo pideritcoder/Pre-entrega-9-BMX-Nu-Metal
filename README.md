@@ -50,7 +50,7 @@ relación con la cultura urbana, el deporte y la música.
 
 ## GitHub Pages
 
-https://pideritcoder.github.io/Pre-entrega-9-BMX/
+https://pideritcoder.github.io/Pre-entrega-9-BMX-Nu-Metal/
 
 ## Autor
 
