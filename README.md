@@ -1,4 +1,3 @@
-
 # BMX y Nu Metal - Cultura Urbana
 
 Pre-entrega 9 - Desarrollo Web | Coderhouse.

@@ -1,10 +1,5 @@
-
 // Distribución de elementos mediante Flexbox.
-@mixin centrar-flex(
-  $horizontal: center,
-  $vertical: center,
-  $direccion: row
-) {
+@mixin centrar-flex($horizontal: center, $vertical: center, $direccion: row) {
   display: flex;
   justify-content: $horizontal;
   align-items: $vertical;
