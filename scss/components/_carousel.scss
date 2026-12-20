@@ -32,6 +32,7 @@
   @include mixins.centrar-flex(center, center);
   opacity: 1;
 
+  // Foco visible sobre las imágenes al navegar con teclado.
   &:focus-visible {
     outline: 3px solid variables.$color-blanco;
     outline-offset: -4px;

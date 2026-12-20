@@ -10,10 +10,6 @@
 // Campos del formulario.
 .campo-formulario {
   border-color: variables.$color-control;
-
-  &:focus {
-    border-color: variables.$color-enlace;
-  }
 }
 
 // Adaptación para tablets y computadores.
